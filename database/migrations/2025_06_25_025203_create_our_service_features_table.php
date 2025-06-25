@@ -14,9 +14,9 @@ return new class extends Migration
         Schema::create('our_service_features', function (Blueprint $table) {
             $table->id();
             $table->foreignId('our_service_id')->constrained()->onDelete('cascade');
-            $table->string('title')->nullable();
-            $table->text('description')->nullable();
-            $table->string('image')->nullable();
+            $table->string('feature_title')->nullable();
+            $table->text('feature_description')->nullable();
+            $table->string('feature_image')->nullable();
             $table->timestamps();
         });
     }
