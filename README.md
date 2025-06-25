@@ -8,18 +8,18 @@
 
 ## Contributor 😎
 
--   <a href="https://github.com/rhishi-kesh" target="_blank">Rhishi kesh</a>
+-   <a href="https://github.com/mizanurmillon" target="_blank">Md Mizanur Rahman</a>
 
 ## Installation 🤷‍♂
 
 To Install & Run This Project You Have To Follow the following Steps:
 
 ```sh
-git clone -b web-api https://github.com/rhishi-kesh/Laravel-Stater-Kit-Craft.git
+git clone https://github.com/mizanurmillon/vladimirac_backend.git
 ```
 
 ```sh
-cd Laravel-Stater-Kit-Craft
+cd vladimirac_backend
 ```
 
 ```sh
