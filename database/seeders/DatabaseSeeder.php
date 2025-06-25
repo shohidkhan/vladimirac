@@ -18,5 +18,9 @@ class DatabaseSeeder extends Seeder
         $this->call(SystemSettingSeeder::class);
         $this->call(DynamicPageSeeder::class);
         $this->call(FaqSeeder::class);
+        $this->call(AboutUsSeeder::class);
+        $this->call(TeamSeeder::class);
+        $this->call(SAVASeeder::class);
+        $this->call(HistorySeeder::class);
     }
 }

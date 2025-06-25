@@ -69,7 +69,91 @@
                         <span class="menu-title">Our Services</span>
                     </a>
                 </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.teams.*') ? 'active' : '' }}"
+                        href="{{ route('admin.teams.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-people-group" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Team</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.our_history.*') ? 'active' : '' }}"
+                        href="{{ route('admin.our_history.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-clock-rotate-left" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Our History</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.certificates.*') ? 'active' : '' }}"
+                        href="{{ route('admin.certificates.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-certificate" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Certificates</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.awards.*') ? 'active' : '' }}"
+                        href="{{ route('admin.awards.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-award" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Awards</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.category.*') ? 'active' : '' }}"
+                        href="{{ route('admin.category.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-layer-group" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Category</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.blog.*') ? 'active' : '' }}"
+                        href="{{ route('admin.blog.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-blog" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Blog</span>
+                    </a>
+                </div>
 
+                <div data-kt-menu-trigger="click"
+                    class="menu-item {{ request()->routeIs(['admin.cms.about.*','admin.cms.sava.*']) ? 'active show' : '' }} menu-accordion">
+                    <span class="menu-link">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-arrows-to-circle" style="font-size:20px;"></i>
+                        </span>
+                        <span class="menu-title">CMS</span>
+                        <span class="menu-arrow"></span>
+                    </span>
+                    <div class="menu-sub menu-sub-accordion">
+                        <div class="menu-item">
+                            <a href="{{ route('admin.cms.about.index') }}"
+                                class="menu-link {{ request()->routeIs('admin.cms.about.index') ? 'active' : '' }}">
+                                <span class="menu-bullet">
+                                    <span class="bullet bullet-dot"></span>
+                                </span>
+                                <span class="menu-title">About</span>
+                            </a>
+                        </div>
+                        <div class="menu-item">
+                            <a href="{{ route('admin.cms.sava.index') }}"
+                                class="menu-link {{ request()->routeIs('admin.cms.sava.index') ? 'active' : '' }}">
+                                <span class="menu-bullet">
+                                    <span class="bullet bullet-dot"></span>
+                                </span>
+                                <span class="menu-title">Sava Operations</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
                 <div data-kt-menu-trigger="click"
                     class="menu-item {{ request()->routeIs(['profile.setting', 'stripe.setting', 'paypal.setting', 'dynamic_page.*', 'system.index', 'mail.setting', 'social.index']) ? 'active show' : '' }} menu-accordion">
                     <span class="menu-link">

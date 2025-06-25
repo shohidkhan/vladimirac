@@ -1,0 +1,53 @@
+<?php
+
+use App\Http\Controllers\Web\Backend\Award\AwardController;
+use App\Http\Controllers\Web\Backend\Blog\BlogController;
+use App\Http\Controllers\Web\Backend\Category\CategoryController;
+use App\Http\Controllers\Web\Backend\Certificate\CertificateController;
+use App\Http\Controllers\Web\Backend\CMS\About\AboutController;
+use App\Http\Controllers\Web\Backend\CMS\SAVA\SAVAController;
+use App\Http\Controllers\Web\Backend\OurHistory\OurHistoryController;
+use App\Http\Controllers\Web\Backend\Team\TeamController;
+use Illuminate\Support\Facades\Route;
+
+Route::prefix('/cms')->name('admin.cms.')->group(function(){
+    Route::controller(AboutController::class)->prefix('/about')->name('about.')->group(function(){
+        Route::get('/','index')->name('index');
+        Route::post('/store','store')->name('store');
+    });
+    Route::controller(SAVAController::class)->prefix('/sava')->name('sava.')->group(function(){
+        Route::get('/','index')->name('index');
+        Route::post('/store','store')->name('store');
+    });
+
+
+});
+
+Route::resource('/teams', TeamController::class)->names('admin.teams');
+Route::post('/teams/status/{id}', [TeamController::class, 'status'])->name('admin.teams.status');
+
+// our history routes
+
+Route::resource('/our_history', OurHistoryController::class)->names('admin.our_history');
+Route::post('/our_history/status/{id}', [OurHistoryController::class, 'status'])->name('admin.our_history.status');
+
+//certificate routes
+Route::resource('/certificates', CertificateController::class)->names('admin.certificates');
+Route::post('/certificates/status/{id}', [CertificateController::class, 'status'])->name('admin.certificates.status');
+
+
+// Award routes
+
+Route::resource('/awards',AwardController::class)->names('admin.awards');
+Route::post('/awards/status/{id}', [AwardController::class, 'status'])->name('admin.award.status');
+
+//category routes
+
+Route::resource('/category',CategoryController::class)->names('admin.category');
+Route::post('/category/status/{id}', [CategoryController::class, 'status'])->name('admin.category.status');
+
+
+//blog routes
+
+Route::resource('/blog',BlogController::class)->names('admin.blog');
+Route::post('/blog/status/{id}', [BlogController::class, 'status'])->name('admin.blog.status');
