@@ -35,7 +35,7 @@ class OurServiceController extends Controller
                     if (! $url) {
                         return '<img class="img-fluid" src="' . asset('backend/images/placeholder/image_placeholder.png') . '" width="50" height="50">';
                     }
-                    return '<img class="img-fluid" src="' . asset($url) . '" width="50" height="50">';
+                    return '<img class="img-fluid" src="' . asset($url) . '" width="50" height="50" style="border-radius: 20%; background-color: #000; padding: 5px">';
                 })
                 ->addColumn('status', function ($data) {
                     $status = ' <div class="form-check form-switch">';
@@ -258,5 +258,49 @@ class OurServiceController extends Controller
         }
         $data->delete();
         return redirect()->back()->with('t-success', 'Service feature deleted successfully.');
+    }
+
+    public function editFeature(int $id)
+    {
+        $data = OurServiceFeature::findOrFail($id);
+        return view('backend.layouts.our-service.edit-feature', compact('data'));
+    }
+
+    public function updateFeature(Request $request, int $id)
+    {
+        $request->validate([
+            'feature_title'       => 'required|string|max:255',
+            'feature_description' => 'required|string|max:500000',
+            'feature_image'       => 'image|mimes:jpeg,png,jpg,gif,svg|max:5120',
+        ]);
+
+        $data = OurServiceFeature::findOrFail($id);
+        try {
+
+            DB::beginTransaction();
+
+            if ($request->hasFile('feature_image')) {
+                if ($data->feature_image) {
+                    unlink($data->feature_image);
+                }
+                $image     = $request->file('feature_image');
+                $imageName = uploadImage($image, 'services/features');
+            } else {
+                $imageName = $data->feature_image;
+            }
+
+            $data->update([
+                'feature_title'       => $request->feature_title,
+                'feature_description' => $request->feature_description,
+                'feature_image'       => $imageName,
+            ]);
+
+            DB::commit();
+            return redirect()->route('admin.services.edit', $data->id)->with('t-success', 'Service feature updated successfully.');
+
+        } catch (\Exception $e) {
+            DB::rollBack();
+            return redirect()->back()->with('t-error', $e->getMessage());
+        }
     }
 }

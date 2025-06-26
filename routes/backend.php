@@ -30,4 +30,6 @@ Route::controller(OurServiceController::class)->group(function () {
     Route::post('/services/destroy/{id}', 'destroy')->name('admin.services.destroy');
 
     Route::get('/services-feature/destroy/{id}', 'destroyFeature')->name('admin.our-service-feature.delete');
+    Route::get('/services-feature/edit/{id}', 'editFeature')->name('admin.our-service-feature.edit');
+    Route::post('/services-feature/update/{id}', 'updateFeature')->name('admin.services-feature.update');
 });

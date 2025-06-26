@@ -22,5 +22,7 @@ class DatabaseSeeder extends Seeder
         $this->call(TeamSeeder::class);
         $this->call(SAVASeeder::class);
         $this->call(HistorySeeder::class);
+        $this->call(OurServicesSeeder::class);
+        $this->call(OurServiceFeaturesSeeder::class);
     }
 }
