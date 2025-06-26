@@ -77,7 +77,7 @@ class CertificateController extends Controller
         $request->validate([
             'title'=>'required|string|max:255',
             'image'=>'nullable|image|mimes:jpeg,png,jpg,gif',
-            'issued_by'=>'required|string',
+            'issued_by'=>'nullable|string',
             'is_verified'=>'boolean|nullable',
         ]);
 
@@ -121,7 +121,7 @@ class CertificateController extends Controller
           $request->validate([
             'title'=>'required|string|max:255',
             'image'=>'nullable|image|mimes:jpeg,png,jpg,gif',
-            'issued_by'=>'required|string',
+            'issued_by'=>'nullable|string',
             'is_verified'=>'boolean|nullable',
         ]);
 

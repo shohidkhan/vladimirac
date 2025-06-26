@@ -75,7 +75,7 @@
                                 </div>
                                 <div class="col-lg-12 mt-4">
                                     <label for="short_description" class="form-label">Short Description</label>
-                                    <textarea name="short_description" id="short_description" class="form-control @error('short_description') is-invalid @enderror"
+                                    <textarea name="short_description"  class="form-control @error('short_description') is-invalid @enderror"
                                         placeholder="Enter Short Description" rows="7">{{ old('short_description') }}</textarea>
                                     @error('short_description')
                                         <span class="invalid-feedback" role="alert">
@@ -84,7 +84,7 @@
                                     @enderror
                                 </div>
                                 <div class="col-lg-12 mt-4">
-                                    <label for="long_description" class="form-label">Short Description</label>
+                                    <label for="long_description" class="form-label">Description</label>
                                     <textarea name="long_description" id="long_description" class="form-control @error('long_description') is-invalid @enderror"
                                         placeholder="Enter Short Description" rows="7">{{ old('long_description') }}</textarea>
                                     @error('long_description')

@@ -38,7 +38,7 @@
                             @method('PUT')
                             @csrf
                             <div class="row">
-                                <div class="col-lg-6 mt-4">
+                                <div class="col-lg-4 mt-4">
                                     <label for="title" class="form-label">Title</label>
                                     <input name="title" id="title" class="form-control @error('title') is-invalid @enderror"
                                         placeholder="Enter title" value="{{ old('title',$data->title) }}" >
@@ -48,7 +48,21 @@
                                         </span>
                                     @enderror
                                 </div>
-                                <div class="col-lg-6 mt-4">
+                                <div class="col-lg-4 mt-4">
+                                    <label for="type" class="form-label">Type</label>
+
+                                    <select name="type" id="type" class="form-control @error('date') is-invalid @enderror">
+                                        <option value="Beginning" {{ $data->type == 'Beginning' ? 'selected' :'' }}>Beginning</option>
+                                        <option value="Expansion" {{ $data->type == 'Expansion' ? 'selected' :'' }}>Expansion</option>
+                                        <option value="Crossing borders" {{ $data->type == 'Crossing borders' ? 'selected' :'' }}>Crossing borders</option>
+                                    </select>
+                                    @error('type')
+                                        <span class="invalid-feedback" role="alert">
+                                            <strong>{{ $message }}</strong>
+                                        </span>
+                                    @enderror
+                                </div>
+                                <div class="col-lg-4 mt-4">
                                     <label for="date" class="form-label">History Date</label>
                                     <input name="date" id="date" type="date" class="form-control @error('date') is-invalid @enderror"
                                         placeholder="Enter date" value="{{ old('date',$data->date) }}">

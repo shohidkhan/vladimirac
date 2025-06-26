@@ -35,7 +35,7 @@ class HistorySeeder extends Seeder
                 'description'=>"As Brexit's implications grew, we decided to obtain an EORI number to maintain trade between Spain and Great Britain. This number is essential for import and export within the EU, identifying companies in transactions with customs, simplifying procedures, and ensuring compliant trade.",
                 'type'=>'Beginning',
                 'date'=>'2010-01-01',
-                'image'=>'backend/images/h3.png',
+                'image'=>'backend/images/h2.png',
                 'created_at'=>now(),
             ],
         ]);
