@@ -13,8 +13,8 @@ class CertificationController extends Controller
     use ApiResponse;
 
     public function getCertificationPageData(){
-        $certificates=Certificate::select('title','issued_by','image','is_verified')->latest()->get();
-        $awards=Award::select('name','award_subject','image','year')->latest()->get();
+        $certificates=Certificate::select('id','title','issued_by','image','is_verified')->latest()->get();
+        $awards=Award::select('id','name','award_subject','image','year')->latest()->get();
 
         $certificationsData=[
             'certificates'=>$certificates,

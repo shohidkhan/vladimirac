@@ -3,12 +3,25 @@
 use App\Http\Controllers\Api\Blog\BlogController;
 use App\Http\Controllers\Api\Certification\CertificationController;
 use App\Http\Controllers\Api\CMS\AboutController;
+use App\Http\Controllers\Api\Contact\ContactController;
+use App\Http\Controllers\Api\job\JobController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/get_about',[AboutController::class,'getAbout']);
+//certifications routes
 Route::get('/certification_data',[CertificationController::class,'getCertificationPageData']);
 Route::get('/certificate/view/{id}',[CertificationController::class,'certificateView']);
 Route::get('/award/view/{id}',[CertificationController::class,'awardView']);
 
+//blog routes
 Route::get('/get_blogs',[BlogController::class,'getAllBlogs']);
 Route::get('/blog/details/{id}',[BlogController::class,'blogDetails']);
+
+//job routes
+
+Route::get('/jobs',[JobController::class,'getAllJobs']);
+Route::get('/job/{id}/details',[JobController::class,'jobDetails']);
+
+//Contact Route
+
+Route::post('/contact',[ContactController::class,'store']);

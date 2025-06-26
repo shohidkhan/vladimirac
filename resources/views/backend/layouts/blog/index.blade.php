@@ -47,7 +47,7 @@
                                         <th>Publish date</th>
                                         <th>Description</th>
                                         <th>Image</th>
-                                        <th>status</th>
+                                        <th>Status</th>
                                         <th class="text-center">Actions</th>
                                     </tr>
                                 </thead>
@@ -141,13 +141,13 @@
                             {
                                 data: 'image',
                                 name: 'image',
-                                orderable: true,
-                                searchable: true
+                                orderable: false,
+                                searchable: false
                             },
                             {
                                 data: 'status',
                                 name: 'status',
-                                orderable: true,
+                                orderable: false,
                                 searchable: true
                             },
 
@@ -230,7 +230,7 @@
 
             // Delete Button
             function deleteItem(id) {
-                let url = '{{ route('admin.blog.destroy', ':id') }}';
+                let url = '{{ route('admin.teams.destroy', ':id') }}';
                 let csrfToken = '{{ csrf_token() }}';
                 $.ajax({
                     type: "DELETE",

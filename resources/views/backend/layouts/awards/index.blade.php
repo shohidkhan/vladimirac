@@ -47,6 +47,7 @@
                                         <th>Award Subject</th>
                                         <th>Year</th>
                                         <th>Image</th>
+                                        <th>Status</th>
                                         <th class="text-center">Actions</th>
                                     </tr>
                                 </thead>
@@ -127,13 +128,13 @@
                             {
                                 data: 'image',
                                 name: 'image',
-                                orderable: true,
-                                searchable: true
+                                orderable: false,
+                                searchable: false
                             },
                             {
                                 data: 'status',
                                 name: 'status',
-                                orderable: true,
+                                orderable: false,
                                 searchable: true
                             },
                             {

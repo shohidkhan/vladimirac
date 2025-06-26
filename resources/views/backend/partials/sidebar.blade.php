@@ -121,6 +121,24 @@
                         <span class="menu-title">Blog</span>
                     </a>
                 </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.job.*') ? 'active' : '' }}"
+                        href="{{ route('admin.job.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-calendar-days"  style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Jobs</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.contact*') ? 'active' : '' }}"
+                        href="{{ route('admin.contact.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-address-card" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Contact</span>
+                    </a>
+                </div>
 
                 <div data-kt-menu-trigger="click"
                     class="menu-item {{ request()->routeIs(['admin.cms.about.*','admin.cms.sava.*']) ? 'active show' : '' }} menu-accordion">
