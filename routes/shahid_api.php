@@ -25,3 +25,8 @@ Route::get('/job/{id}/details',[JobController::class,'jobDetails']);
 //Contact Route
 
 Route::post('/contact',[ContactController::class,'store']);
+
+
+Route::group(['middleware' => ['jwt.verify']], function () {
+    Route::post('/apply',[JobController::class,'applyJob']);
+});

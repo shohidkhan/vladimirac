@@ -131,6 +131,15 @@
                     </a>
                 </div>
                 <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.apply_job.*') ? 'active' : '' }}"
+                        href="{{ route('admin.apply_job.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-blender-phone" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Applicants</span>
+                    </a>
+                </div>
+                <div class="menu-item">
                     <a class="menu-link {{ request()->routeIs('admin.contact*') ? 'active' : '' }}"
                         href="{{ route('admin.contact.index') }}">
                         <span class="menu-icon">

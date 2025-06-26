@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Web\Backend\ApplyJob\ApplyJobController;
 use App\Http\Controllers\Web\Backend\Award\AwardController;
 use App\Http\Controllers\Web\Backend\Blog\BlogController;
 use App\Http\Controllers\Web\Backend\Category\CategoryController;
@@ -64,4 +65,11 @@ Route::controller(ContactController::class)->group(function(){
     Route::get('/contacts','index')->name('admin.contact.index');
     Route::get('/contact/{id}','edit')->name('admin.contact.edit');
     Route::post('/contact/{id}/delete','destroy')->name('admin.contact.destroy');
+});
+
+Route::controller(ApplyJobController::class)->group(function(){
+    Route::get('/applyJobs','index')->name('admin.apply_job.index');
+    Route::get('/applyJobs/{id}','edit')->name('admin.apply_job.edit');
+    Route::post('/applyJobs/{id}/update','update')->name('admin.apply_job.update');
+    Route::post('/applyJobs/{id}/delete','destroy')->name('admin.apply_job.destroy');
 });
