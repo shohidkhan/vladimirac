@@ -2,9 +2,13 @@
 
 namespace App\Http\Controllers\Web\Backend;
 
-use Illuminate\Http\Request;
-use App\Http\Controllers\Controller;
 use App\Models\OurService;
+use Illuminate\Support\Str;
+use Illuminate\Http\Request;
+use App\Models\OurServiceFeature;
+use Illuminate\Http\JsonResponse;
+use Illuminate\Support\Facades\DB;
+use App\Http\Controllers\Controller;
 use Yajra\DataTables\Facades\DataTables;
 
 class OurServiceController extends Controller
@@ -63,5 +67,191 @@ class OurServiceController extends Controller
     public function create()
     {
         return view('backend.layouts.our-service.create');
+    }
+
+    public function store(Request $request)
+    {
+        $request->validate([
+            'title' => 'required|string|max:255',
+            'description' => 'required|string|max:500000',
+            'image' => 'required|image|mimes:jpeg,png,jpg,gif,svg|max:5120',
+            'address' => 'required|string|max:255',
+            'annual_meter' => 'required|string|max:255',
+            'annual_tons' => 'required|string|max:255',
+            'per_year_client' => 'required|string|max:255',
+            'annual_shipment' => 'required|string|max:255',
+        ]);
+
+        try{
+
+            DB::beginTransaction();
+
+            if($request->hasFile('image')) {
+                $image                        = $request->file('image');
+                $imageName                    = uploadImage($image, 'services');
+            }
+
+            $service = OurService::create([
+                'title' => $request->title,
+                'slug' => Str::slug($request->title),
+                'description' => $request->description,
+                'image' => $imageName,
+                'address' => $request->address,
+                'annual_meter' => $request->annual_meter,
+                'annual_tons' => $request->annual_tons,
+                'per_year_client' => $request->per_year_client,
+                'annual_shipment' => $request->annual_shipment,
+            ]);
+
+            if($request->services && is_array($request->services)){
+                foreach($request->services as $featureData){
+                    if($featureData['feature_image']) {
+                        $feature_image                        = $featureData['feature_image'];
+                        $FeatureImageName                    = uploadImage($feature_image, 'services/features');
+                   } else{
+                        $FeatureImageName = null;
+                   }
+                  $feature = $service->OurServiceFeatures()->create([
+                      'feature_title' => $featureData['feature_title'],
+                      'feature_description' => $featureData['feature_description'],
+                      'feature_image' => $FeatureImageName
+                  ]);
+                }
+            }
+            DB::commit();
+            return redirect()->route('admin.services.index')->with('t-success', 'Service created successfully.');
+
+        }catch(\Exception $e){
+            DB::rollBack();
+            return redirect()->back()->with('t-error', $e->getMessage());
+        }
+    }
+
+
+
+    public function status(int $id): JsonResponse {
+        $data = OurService::findOrFail($id);
+        if ($data->status == 'inactive') {
+            $data->status = 'active';
+            $data->save();
+
+            return response()->json([
+                'success' => true,
+                'message' => 'Published Successfully.',
+                'data'    => $data,
+            ]);
+        } else {
+            $data->status = 'inactive';
+            $data->save();
+
+            return response()->json([
+                'success' => false,
+                'message' => 'Unpublished Successfully.',
+                'data'    => $data,
+            ]);
+        }
+    }
+
+    public function destroy(int $id): JsonResponse {
+
+        $data = OurService::findOrFail($id);
+
+        if($data->image){
+            unlink($data->image);
+        }
+
+        $feature = $data->OurServiceFeatures()->get();
+        foreach($feature as $featureData){
+            if($featureData->feature_image){
+                unlink($featureData->feature_image);
+            }
+        }
+
+        $data->delete();
+
+        return response()->json([
+            't-success' => true,
+            'message'   => 'Deleted successfully.',
+        ]);
+    }
+
+    public function edit(int $id)
+    {
+        $data = OurService::with('OurServiceFeatures')->findOrFail($id);
+        return view('backend.layouts.our-service.edit', compact('data'));
+    }
+
+    public function update(Request $request, int $id)
+    {
+        $request->validate([
+            'title' => 'required|string|max:255',
+            'description' => 'required|string|max:500000',
+            'image' => 'image|mimes:jpeg,png,jpg,gif,svg|max:5120',
+            'address' => 'required|string|max:255',
+            'annual_meter' => 'required|string|max:255',
+            'annual_tons' => 'required|string|max:255',
+            'per_year_client' => 'required|string|max:255',
+            'annual_shipment' => 'required|string|max:255',
+        ]);
+
+        $data = OurService::findOrFail($id);
+        try{
+
+            DB::beginTransaction();
+
+            if($request->hasFile('image')) {
+                if($data->image){
+                    unlink($data->image);
+                }
+                $image                        = $request->file('image');
+                $imageName                    = uploadImage($image, 'services');
+            }else{
+                $imageName = $data->image;
+            }
+
+            $service = OurService::findOrFail($id);
+            $service->update([
+                'title' => $request->title,
+                'slug' => Str::slug($request->title),
+                'description' => $request->description,
+                'image' => $imageName,
+                'address' => $request->address,
+                'annual_meter' => $request->annual_meter,
+                'annual_tons' => $request->annual_tons,
+                'per_year_client' => $request->per_year_client,
+                'annual_shipment' => $request->annual_shipment,
+            ]);
+
+            if($request->services && is_array($request->services)){
+                foreach($request->services as $featureData){
+                    if($featureData['feature_image']) {
+                        $feature_image                        = $featureData['feature_image'];
+                        $FeatureImageName                    = uploadImage($feature_image, 'services/features');
+                   } else{
+                        $FeatureImageName = null;
+                   }
+                  $feature = $service->OurServiceFeatures()->create([
+                      'feature_title' => $featureData['feature_title'],
+                      'feature_description' => $featureData['feature_description'],
+                      'feature_image' => $FeatureImageName
+                  ]);
+                }
+            }
+            DB::commit();
+            return redirect()->route('admin.services.index')->with('t-success', 'Service updated successfully.');
+
+        }catch(\Exception $e){
+            DB::rollBack();
+            return redirect()->back()->with('t-error', $e->getMessage());
+        }
+    }
+
+    public function destroyFeature(int $id){
+        $data = OurServiceFeature::findOrFail($id);
+        if($data->feature_image){
+            unlink($data->feature_image);
+        }
+        $data->delete();
+        return redirect()->back()->with('t-success', 'Service feature deleted successfully.');
     }
 }

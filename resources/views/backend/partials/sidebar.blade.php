@@ -6,13 +6,11 @@
     <!--begin::Brand-->
     <div class="px-10 pb-5 aside-logo flex-column-auto pt-9" id="kt_aside_logo">
         <!--begin::Logo-->
-        <a href="{{ route('admin.dashboard') }}">
+       <a href="{{ route('admin.dashboard') }}" style="display: block; width: 200px; height: auto;">
             <img alt="Logo" src="{{ asset($systemSetting->logo ?? 'backend/media/logos/logo-default.svg') }}"
-                class="max-h-50px logo-default theme-light-show" />
-            {{-- <img alt="Logo" src="{{ asset($systemSetting->logo ?? 'backend/media/logos/logo-default.svg') }}"
-                class="max-h-50px logo-default theme-dark-show" /> --}}
+                class="max-h-50px logo-default theme-light-show" style="width: 100%; height: auto;" />
             <img alt="Logo" src="{{ asset($systemSetting->logo ?? 'backend/media/logos/logo-default.svg') }}"
-                class="max-h-50px logo-minimize" />
+                class="max-h-50px logo-minimize" style="width: 100%; height: auto;" />
         </a>
         <!--end::Logo-->
     </div>
