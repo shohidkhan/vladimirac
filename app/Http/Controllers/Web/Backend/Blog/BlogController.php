@@ -18,10 +18,7 @@ class BlogController extends Controller
     {
          if ($request->ajax()) {
             $data = Blog::with('category')->latest()->get();
-            if (!empty($request->input('search.value'))) {
-                $searchTerm = $request->input('search.value');
-                $data->where('name', 'LIKE', "%$searchTerm%");
-            }
+
             return DataTables::of($data)
                 ->addIndexColumn()
                 ->addColumn('image', function ($data) {
@@ -35,6 +32,28 @@ class BlogController extends Controller
                 ->addColumn('category_id',function($data){
                     $category=$data->category->name;
                     return $category;
+                })
+
+                ->addColumn('short_description',function($data){
+                    $short_desc=$data->short_description;
+
+                    $short_desc_content = strlen($short_desc) > 60 ? substr($short_desc,0,60).'...':$short_desc;
+
+                    return "$short_desc_content";
+                })
+
+                ->addColumn('title',function($data){
+                    $title=$data->title;
+
+                    $titleContent= strlen($data) > 30 ? substr($title,0,30).'...':$title;
+
+                    return $titleContent;
+
+                })
+
+                ->addColumn('published_date',function($data){
+                    $dateFormate=Carbon::parse($data->published_date)->format('d M Y');
+                    return $dateFormate;
                 })
 
                 ->addColumn('status', function ($data) {
@@ -57,7 +76,7 @@ class BlogController extends Controller
                             </a>
                             </div></div>';
                 })
-                ->rawColumns(['action','status','image'])
+                ->rawColumns(['action','status','image','published_date','short_description','category_id','title'])
                 ->make(true);
         }
         return view('backend.layouts.blog.index');
@@ -119,7 +138,8 @@ class BlogController extends Controller
     public function edit(string $id)
     {
         $data = Blog::findOrFail($id);
-        return view('backend.layouts.blog.edit', compact('data'));
+        $categories=Category::latest()->get();
+        return view('backend.layouts.blog.edit', compact('data','categories'));
     }
 
     /**
@@ -132,7 +152,6 @@ class BlogController extends Controller
             'category_id'=>'required',
             'image'=>'nullable|image|mimes:jpeg,png,jpg,gif',
             'author'=>'required|string',
-            'published_date'=>'required|date',
             'short_description'=>'nullable|string',
             'long_description'=>'required|string',
         ]);

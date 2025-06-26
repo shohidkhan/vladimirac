@@ -1,5 +1,5 @@
 @extends('backend.app')
-@section('title', 'Edit Member')
+@section('title', 'Edit blog')
 @section('content')
     <!--begin::Toolbar-->
     <div class="toolbar" id="kt_toolbar">
@@ -18,7 +18,7 @@
                         <a href="{{ route('admin.dashboard') }}" class="text-muted text-hover-primary"> Home </a>
                     </li>
 
-                    <li class="breadcrumb-item text-muted"> Edit Member </li>
+                    <li class="breadcrumb-item text-muted"> Edit blog </li>
 
                 </ul>
                 <!--end::Breadcrumb-->
@@ -33,63 +33,67 @@
             <div class="row">
                 <div class="col-md-12">
                     <div class="card card-body">
-                        <h1 class="mb-4">Edit Member</h1>
-                        <form action="{{ route('admin.teams.update',$data->id) }}" method="POST" enctype="multipart/form-data">
+                        <h1 class="mb-4">Edit blog</h1>
+                        <form action="{{ route('admin.blog.update',$data->id) }}" method="POST" enctype="multipart/form-data">
                             @method('PUT')
                             @csrf
                             <div class="row">
-                                <div class="col-lg-6 mt-4">
-                                    <label for="name" class="form-label">Name</label>
-                                    <input name="name" id="name" class="form-control @error('name') is-invalid @enderror"
-                                        placeholder="Enter name" value="{{ old('name',$data->name) }}" >
-                                    @error('name')
-                                        <span class="invalid-feedback" role="alert">
-                                            <strong>{{ $message }}</strong>
-                                        </span>
-                                    @enderror
-                                </div>
-                                <div class="col-lg-6 mt-4">
-                                    <label for="position" class="form-label">Position</label>
-                                    <input name="position" id="position" class="form-control @error('position') is-invalid @enderror"
-                                        placeholder="Enter position" value="{{ old('position',$data->position) }}">
-                                    @error('position')
+                                <div class="col-lg-4 mt-4">
+                                    <label for="title" class="form-label">Title</label>
+                                    <input name="title" id="title" class="form-control @error('title') is-invalid @enderror"
+                                        placeholder="Enter title" value="{{ old('title',$data->title) }}" >
+                                    @error('title')
                                         <span class="invalid-feedback" role="alert">
                                             <strong>{{ $message }}</strong>
                                         </span>
                                     @enderror
                                 </div>
                                 <div class="col-lg-4 mt-4">
-                                    <label for="twitter" class="form-label">Twitter</label>
-                                    <input name="twitter" id="twitter" class="form-control @error('twitter') is-invalid @enderror"
-                                        placeholder="Enter twitter link" value="{{ old('twitter',$data->twitter) }}">
-                                    @error('twitter')
+                                    <label for="author" class="form-label">Author</label>
+                                    <input name="author" id="author" class="form-control @error('author') is-invalid @enderror"
+                                        placeholder="Enter author" value="{{ old('author',$data->author) }}">
+                                    @error('author')
                                         <span class="invalid-feedback" role="alert">
                                             <strong>{{ $message }}</strong>
                                         </span>
                                     @enderror
                                 </div>
                                 <div class="col-lg-4 mt-4">
-                                    <label for="linkedin" class="form-label">Linkedin</label>
-                                    <input name="linkedin" id="linkedin" class="form-control @error('linkedin') is-invalid @enderror"
-                                        placeholder="Enter linkedin link" value="{{ old('linkedin',$data->linkedin) }}">
-                                    @error('linkedin')
+                                    <label for="">Category</label>
+                                    <select name="category_id" id="category_id" class="form-control @error('category_id') is-invalid @enderror">
+                                        <option value="">Select Category</option>
+                                        @foreach ($categories as $category)
+                                            <option value="{{ $category->id }}" {{ old('category_id',$data->category_id) == $category->id ? 'selected': '' }}>{{ $category->name }}</option>
+                                        @endforeach
+                                    </select>
+                                    @error('category_id')
                                         <span class="invalid-feedback" role="alert">
                                             <strong>{{ $message }}</strong>
                                         </span>
                                     @enderror
                                 </div>
-                                <div class="col-lg-4 mt-4">
-                                    <label for="instagram" class="form-label">Instagram</label>
-                                    <input name="instagram" id="instagram" class="form-control @error('instagram',$data->instagram) is-invalid @enderror"
-                                        placeholder="Enter instagram link" value="{{ old('instagram',$data->instagram) }}">
-                                    @error('instagram')
+                                <div class="col-lg-12 mt-4">
+                                    <label for="short_description" class="form-label">Short Description</label>
+                                    <textarea name="short_description"  class="form-control @error('short_description') is-invalid @enderror"
+                                        placeholder="Enter Short Description" rows="7">{{ old('short_description',$data->short_description) }}</textarea>
+                                    @error('short_description')
+                                        <span class="invalid-feedback" role="alert">
+                                            <strong>{{ $message }}</strong>
+                                        </span>
+                                    @enderror
+                                </div>
+                                <div class="col-lg-12 mt-4">
+                                    <label for="long_description" class="form-label">Description</label>
+                                    <textarea name="long_description" id="long_description" class="form-control @error('long_description') is-invalid @enderror"
+                                        placeholder="Enter Short Description" rows="7">{{ old('long_description',$data->long_description) }}</textarea>
+                                    @error('long_description')
                                         <span class="invalid-feedback" role="alert">
                                             <strong>{{ $message }}</strong>
                                         </span>
                                     @enderror
                                 </div>
 
-                                <div class="col-lg-6 mt-4">
+                                <div class="col-lg-12 mt-4">
                                     <div class="input-style-1">
                                         <label for="image">Image:</label>
                                         <input type="file" class="dropify @error('image') is-invalid @enderror"
@@ -101,25 +105,14 @@
                                             <strong>{{ $message }}</strong>
                                         </span>
                                     @enderror
+                                </div>
                             </div>
-
-                            <div class="col-lg-6 mt-4">
-                                <label for="bio" class="form-label">Bio</label>
-                                <textarea name="bio" id="bio" class="form-control @error('bio') is-invalid @enderror"
-                                    placeholder="Enter bio"  rows="8">{{ old('bio',$data->bio) }}</textarea>
-                                @error('bio')
-                                    <span class="invalid-feedback" role="alert">
-                                        <strong>{{ $message }}</strong>
-                                    </span>
-                                @enderror
-                            </div>
-                        </div>
 
 
 
                             <div class="mt-4">
                                 <input type="submit" class="btn btn-primary btn-lg" value="Submit">
-                                <a href="{{ route('admin.teams.index') }}" class="btn btn-danger btn-lg">Back</a>
+                                <a href="{{ route('admin.blog.index') }}" class="btn btn-danger btn-lg">Back</a>
                             </div>
                         </form>
                     </div>
@@ -128,3 +121,19 @@
         </div>
     </section>
 @endsection
+@push('script')
+    <script>
+        ClassicEditor
+            .create(document.querySelector('#long_description'))
+            .catch(error => {
+                console.error(error);
+            });
+
+            ClassicEditor
+            .create(document.querySelector('#short_description'))
+            .catch(error => {
+                console.error(error);
+            });
+
+    </script>
+@endpush
