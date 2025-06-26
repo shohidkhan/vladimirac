@@ -196,7 +196,7 @@
                             @foreach($data->OurServiceFeatures as $serviceFeature)
                             <div class="card-body border singel-service-feature mt-3">
                                 
-                                <a href="{{ route('admin.our-service-feature.delete', $serviceFeature->id) }}" class="border-0 bg-transparent service-feature-remove btn-sm float-end">
+                                <a href="{{ route('admin.our-service-feature.delete', $serviceFeature->id) }}" class="border-0 bg-transparent btn-sm float-end">
                         
                                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#dc3545" stroke-width="2" stroke-linecap="round"
                                 stroke-linejoin="round" >
@@ -205,7 +205,7 @@
                                 <path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3" />
                                 </svg>
                                 </a>
-                                <a href="javascript:void(0)" class="border-0 bg-transparent service-feature-remove btn-sm float-end">
+                                <a href="{{ route('admin.our-service-feature.edit', $serviceFeature->id) }}" class="border-0 bg-transparent btn-sm float-end">
                                     
                                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#dc3545" stroke-width="2.25"
                                 stroke-linecap="round" stroke-linejoin="round" >
@@ -228,7 +228,7 @@
 
                                 <div class="mt-4">
                                     <h2>Icon:</h2>
-                                    <img src="{{ asset($serviceFeature->feature_image) }}" alt="" width="100">
+                                    <img src="{{ asset($serviceFeature->feature_image) }}" alt="" width="100" style="border-radius: 20%; background-color: #000000;">
                                 </div>
 
                             </div>
