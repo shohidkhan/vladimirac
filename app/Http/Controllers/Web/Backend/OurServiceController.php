@@ -169,7 +169,7 @@ class OurServiceController extends Controller
         $data->delete();
 
         return response()->json([
-            't-success' => true,
+            'success' => true,
             'message'   => 'Deleted successfully.',
         ]);
     }

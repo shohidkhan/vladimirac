@@ -149,6 +149,16 @@
                     </a>
                 </div>
 
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.sector*') ? 'active' : '' }}"
+                        href="{{ route('admin.sector.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-clipboard" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Sector</span>
+                    </a>
+                </div>
+
                 <div data-kt-menu-trigger="click"
                     class="menu-item {{ request()->routeIs(['admin.cms.about.*','admin.cms.sava.*']) ? 'active show' : '' }} menu-accordion">
                     <span class="menu-link">

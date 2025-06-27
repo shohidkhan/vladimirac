@@ -93,7 +93,6 @@ class ApplyJobController extends Controller
         }
 
         $applicant->delete();
-
            return response()->json([
             'success' => true,
             'message' => 'awards deleted successfully.',

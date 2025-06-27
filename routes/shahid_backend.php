@@ -10,6 +10,7 @@ use App\Http\Controllers\Web\Backend\CMS\SAVA\SAVAController;
 use App\Http\Controllers\Web\Backend\Contact\ContactController;
 use App\Http\Controllers\web\Backend\Job\JobController;
 use App\Http\Controllers\Web\Backend\OurHistory\OurHistoryController;
+use App\Http\Controllers\Web\Backend\Sector\SectorController;
 use App\Http\Controllers\Web\Backend\Team\TeamController;
 use Illuminate\Support\Facades\Route;
 
@@ -73,3 +74,9 @@ Route::controller(ApplyJobController::class)->group(function(){
     Route::post('/applyJobs/{id}/update','update')->name('admin.apply_job.update');
     Route::post('/applyJobs/{id}/delete','destroy')->name('admin.apply_job.destroy');
 });
+
+Route::resource('/sector',SectorController::class)->names('admin.sector');
+Route::post('/sector/status/{id}', [SectorController::class, 'status'])->name('admin.sector.status');
+Route::get('/company/delete/{id}',[SectorController::class,'companyDelete'])->name('admin.company.delete');
+Route::get('/company/edit/{id}',[SectorController::class,'companyEdit'])->name('admin.company.edit');
+Route::post('/company/update/{id}',[SectorController::class,'companyUpdate'])->name('admin.company.update');
