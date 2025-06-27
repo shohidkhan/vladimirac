@@ -1,15 +1,15 @@
 <?php
 
-use App\Http\Controllers\Api\Auth\LoginController;
-use App\Http\Controllers\Api\CategoryController;
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\Api\SocialAuthController;
-use App\Http\Controllers\Api\Auth\RegisterController;
-use App\Http\Controllers\Api\DynamicPageController;
 use App\Http\Controllers\Api\FaqController;
-use App\Http\Controllers\Api\SitesettingController;
-use App\Http\Controllers\Api\SocialLinkController;
 use App\Http\Controllers\Api\UserController;
+use App\Http\Controllers\Api\Auth\LoginController;
+use App\Http\Controllers\Api\SocialAuthController;
+use App\Http\Controllers\Api\SocialLinkController;
+use App\Http\Controllers\Api\DynamicPageController;
+use App\Http\Controllers\Api\OurServicesController;
+use App\Http\Controllers\Api\SitesettingController;
+use App\Http\Controllers\Api\Auth\RegisterController;
 
 /*
 |--------------------------------------------------------------------------
@@ -86,4 +86,9 @@ Route::group(['middleware' => ['jwt.verify']], function () {
         Route::post('/logout', 'logoutUser');
         Route::delete('/delete', 'deleteUser');
     });
+});
+
+Route::controller(OurServicesController::class)->group(function () {
+    Route::get('/services', 'getServices');
+    Route::get('/services/feature/{id}', 'getServicesFeature');
 });
