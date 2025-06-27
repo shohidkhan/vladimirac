@@ -4,6 +4,7 @@ use App\Http\Controllers\Api\Blog\BlogController;
 use App\Http\Controllers\Api\Certification\CertificationController;
 use App\Http\Controllers\Api\CMS\AboutController;
 use App\Http\Controllers\Api\Contact\ContactController;
+use App\Http\Controllers\Api\CountryController;
 use App\Http\Controllers\Api\HolidayController;
 use App\Http\Controllers\Api\job\JobController;
 use App\Http\Controllers\Api\Sector\SectorController;
@@ -39,3 +40,5 @@ Route::get('/get_company/{id}',[SectorController::class,'getCompanies']);
 
 
 Route::get('/holidays',[HolidayController::class,'index']);
+
+Route::get('/countries',[CountryController::class,'index']);
