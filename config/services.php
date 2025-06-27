@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'calendarific'=>[
+        'api_key'=>env('CALENDARIFIC_KEY')
+    ]
+
 ];
