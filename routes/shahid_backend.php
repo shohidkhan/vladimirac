@@ -1,11 +1,14 @@
 <?php
 
+use App\Http\Controllers\Web\Backend\ApplyJob\ApplyJobController;
 use App\Http\Controllers\Web\Backend\Award\AwardController;
 use App\Http\Controllers\Web\Backend\Blog\BlogController;
 use App\Http\Controllers\Web\Backend\Category\CategoryController;
 use App\Http\Controllers\Web\Backend\Certificate\CertificateController;
 use App\Http\Controllers\Web\Backend\CMS\About\AboutController;
 use App\Http\Controllers\Web\Backend\CMS\SAVA\SAVAController;
+use App\Http\Controllers\Web\Backend\Contact\ContactController;
+use App\Http\Controllers\web\Backend\Job\JobController;
 use App\Http\Controllers\Web\Backend\OurHistory\OurHistoryController;
 use App\Http\Controllers\Web\Backend\Team\TeamController;
 use Illuminate\Support\Facades\Route;
@@ -51,3 +54,22 @@ Route::post('/category/status/{id}', [CategoryController::class, 'status'])->nam
 
 Route::resource('/blog',BlogController::class)->names('admin.blog');
 Route::post('/blog/status/{id}', [BlogController::class, 'status'])->name('admin.blog.status');
+
+
+// job routes
+
+Route::resource('/job',JobController::class)->names('admin.job');
+Route::post('/job/status/{id}', [JobController::class, 'status'])->name('admin.job.status');
+
+Route::controller(ContactController::class)->group(function(){
+    Route::get('/contacts','index')->name('admin.contact.index');
+    Route::get('/contact/{id}','edit')->name('admin.contact.edit');
+    Route::post('/contact/{id}/delete','destroy')->name('admin.contact.destroy');
+});
+
+Route::controller(ApplyJobController::class)->group(function(){
+    Route::get('/applyJobs','index')->name('admin.apply_job.index');
+    Route::get('/applyJobs/{id}','edit')->name('admin.apply_job.edit');
+    Route::post('/applyJobs/{id}/update','update')->name('admin.apply_job.update');
+    Route::post('/applyJobs/{id}/delete','destroy')->name('admin.apply_job.destroy');
+});

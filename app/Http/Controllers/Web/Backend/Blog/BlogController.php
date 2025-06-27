@@ -37,7 +37,7 @@ class BlogController extends Controller
                 ->addColumn('short_description',function($data){
                     $short_desc=$data->short_description;
 
-                    $short_desc_content = strlen($short_desc) > 60 ? substr($short_desc,0,60).'...':$short_desc;
+                    $short_desc_content = strlen($short_desc) > 60 ? substr($short_desc,0,50).'...':$short_desc;
 
                     return "$short_desc_content";
                 })
@@ -171,15 +171,14 @@ class BlogController extends Controller
 
         // return $request->all();
 
-        $blog->update([
-            'title' => $request->title,
-            'category_id' => $request->category_id,
-            'image' => $imageName,
-            'author' => $request->author,
-            'published_date' => $blog->published_date,
-            'short_description' => $request->short_description,
-            'long_description' => $request->long_description,
-        ]);
+        $blog->title = $request->title;
+        $blog->category_id = $request->category_id;
+        $blog->image = $imageName;
+        $blog->author = $request->author;
+        $blog->published_date = $request->published_date ?? $blog->published_date;
+        $blog->short_description = $request->short_description;
+        $blog->long_description = $request->long_description;
+        $blog->save();
         return to_route('admin.blog.index')->with('t-success', 'blog member updated successfully.');
     }
 

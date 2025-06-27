@@ -127,13 +127,13 @@
                             {
                                 data: 'image',
                                 name: 'image',
-                                orderable: true,
-                                searchable: true
+                                orderable: false,
+                                searchable: false
                             },
                             {
                                 data: 'status',
                                 name: 'status',
-                                orderable: true,
+                                orderable: false,
                                 searchable: true
                             },
                             {

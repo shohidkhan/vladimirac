@@ -28,5 +28,6 @@ class DatabaseSeeder extends Seeder
         $this->call(BlogSeeder::class);
         $this->call(AwardSeeder::class);
         $this->call(CertificateSeeder::class);
+        $this->call(JobSeeder::class);
     }
 }

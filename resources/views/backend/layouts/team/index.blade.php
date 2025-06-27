@@ -108,8 +108,8 @@
                             {
                                 data: 'image',
                                 name: 'image',
-                                orderable: true,
-                                searchable: true
+                                orderable: false,
+                                searchable: false
                             },
                             {
                                 data: 'name',
@@ -126,19 +126,19 @@
                             {
                                 data: 'linkedin',
                                 name: 'linkedin',
-                                orderable: true,
+                                orderable: false,
                                 searchable: true
                             },
                             {
                                 data: 'twitter',
                                 name: 'twitter',
-                                orderable: true,
+                                orderable: false,
                                 searchable: true
                             },
                             {
                                 data: 'status',
                                 name: 'status',
-                                orderable: true,
+                                orderable: false,
                                 searchable: true
                             },
                             {

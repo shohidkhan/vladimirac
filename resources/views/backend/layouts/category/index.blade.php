@@ -44,6 +44,7 @@
                                     <tr>
                                         <th>#</th>
                                         <th>Name</th>
+                                        <th class="text-center">Status</th>
                                         <th class="text-center">Actions</th>
                                     </tr>
                                 </thead>
@@ -112,7 +113,7 @@
                             {
                                 data: 'status',
                                 name: 'status',
-                                orderable: true,
+                                orderable: false,
                                 searchable: true
                             },
                             {
