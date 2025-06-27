@@ -211,6 +211,7 @@ class SectorController extends Controller
         }
         $data->delete();
 
+
         return response()->json([
             'success' => true,
             'message'   => 'Deleted successfully.',
