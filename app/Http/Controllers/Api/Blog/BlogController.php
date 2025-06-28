@@ -21,7 +21,7 @@ class BlogController extends Controller
     }
 
     public function blogDetails($id)  {
-        $blog=Blog::select('id','category_id','author','published_date','image','long_description','title')->with('category:id,name')->findOrFail($id);
+        $blog=Blog::select('id','category_id','author','published_date','image','long_description','title')->with('category:id,name')->find($id);
 
         if(!$blog){
             return $this->error([],'Did not found details of the blog.',422);
