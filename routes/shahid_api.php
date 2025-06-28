@@ -2,12 +2,16 @@
 
 use App\Http\Controllers\Api\Blog\BlogController;
 use App\Http\Controllers\Api\Certification\CertificationController;
+use App\Http\Controllers\Api\CMR\CMRController;
 use App\Http\Controllers\Api\CMS\AboutController;
 use App\Http\Controllers\Api\Contact\ContactController;
 use App\Http\Controllers\Api\CountryController;
 use App\Http\Controllers\Api\HolidayController;
 use App\Http\Controllers\Api\job\JobController;
 use App\Http\Controllers\Api\Sector\SectorController;
+use App\Http\Controllers\Api\TransportNotice\TransportNoticeController;
+use App\Http\Controllers\Api\TransportRegulation\TransportRegulationController;
+use App\Http\Controllers\Api\TransportRestriction\TransportRestrictionController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/get_about',[AboutController::class,'getAbout']);
@@ -42,3 +46,8 @@ Route::get('/get_company/{id}',[SectorController::class,'getCompanies']);
 Route::get('/holidays',[HolidayController::class,'index']);
 
 Route::get('/countries',[CountryController::class,'index']);
+
+Route::get('/transport-restriction',[TransportRestrictionController::class,'getTransportRestrictionData']);
+Route::get('/transport-regulation',[TransportRegulationController::class,'getTransportRegulationData']);
+Route::get('/cmr-convention',[CMRController::class,'index']);
+Route::get('/transport-notice',[TransportNoticeController::class,'index']);

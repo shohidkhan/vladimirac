@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Http\Controllers\web\Backend\Compliance;
+namespace App\Http\Controllers\Web\Backend\Compliance;
 
 use App\Http\Controllers\Controller;
 use App\Models\Compliance;

@@ -3,6 +3,7 @@
 namespace Database\Seeders;
 
 use App\Models\TransportNotice;
+use Carbon\Carbon;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
@@ -19,6 +20,7 @@ class TransportNoticeSeeder extends Seeder
                 'sub_title'=>'Defines conditions for goods transport contracts',
                 'code'=>'BOE-A-200918004',
                 'file'=>'/frontend/transport_notice.pdf',
+                'date'=>Carbon::now()->format('Y-m-d'),
                 'created_at'=>now(),
             ],
             [
@@ -26,6 +28,7 @@ class TransportNoticeSeeder extends Seeder
                 'sub_title'=>'Regulates road infrastructure and planning',
                 'code'=>'BOE-A-200918004345',
                 'file'=>'/frontend/transport_notice.pdf',
+                'date'=>Carbon::now()->format('Y-m-d'),
                 'created_at'=>now(),
             ],
             [
@@ -33,6 +36,7 @@ class TransportNoticeSeeder extends Seeder
                 'sub_title'=>'Technical and safety standards for vehicles',
                 'code'=>'BOE-A-2009180043454354',
                 'file'=>'/frontend/transport_notice.pdf',
+                'date'=>Carbon::now()->format('Y-m-d'),
                 'created_at'=>now(),
             ],
             [
@@ -40,6 +44,7 @@ class TransportNoticeSeeder extends Seeder
                 'sub_title'=>'Regulates control documents in road transport',
                 'code'=>'BOE-A-20091800434536',
                 'file'=>'/frontend/transport_notice.pdf',
+                'date'=>Carbon::now()->format('Y-m-d'),
                 'created_at'=>now(),
             ],
         ]);

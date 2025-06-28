@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Http\Controllers\web\Backend\TransportRegulation;
+namespace App\Http\Controllers\Web\Backend\TransportRegulation;
 
 use App\Http\Controllers\Controller;
 use App\Models\TransportRegulation;

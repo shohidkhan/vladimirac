@@ -17,6 +17,7 @@ return new class extends Migration
             $table->string('sub_title');
             $table->string('code');
             $table->string('file');
+            $table->date('date');
             $table->enum('status', ['active','inactive'])->default('active');
             $table->timestamps();
         });

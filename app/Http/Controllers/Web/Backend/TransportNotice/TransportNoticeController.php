@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Web\Backend\TransportNotice;
 
 use App\Http\Controllers\Controller;
 use App\Models\TransportNotice;
+use Carbon\Carbon;
 use Illuminate\Http\Request;
 use Yajra\DataTables\DataTables;
 
@@ -86,7 +87,7 @@ class TransportNoticeController extends Controller
         $request->validate([
             'title' => 'required|string|max:255',
             'sub_title' => 'required|string|max:255',
-            'code' => 'required|unique:transports_notices,code',
+            'code' => 'required|unique:transport_notices,code',
             'file' => 'required|file|mimes:pdf',
         ]);
 
@@ -96,12 +97,13 @@ class TransportNoticeController extends Controller
             $imageName = uploadImage($image, 'transport_notice');
         }
 
-
-        TransportNotice::create([
+        $todayDate=Carbon::now()->format('Y-m-d');
+        $t=TransportNotice::create([
             'title' => $request->title,
             'sub_title' => $request->sub_title,
             'file' => $request->file('file') ? $imageName : null,
             'code' => $request->code,
+            'date'=>$todayDate,
         ]);
         return to_route('admin.transport_notice.index')->with('t-success', 'transport notice created successfully.');
     }

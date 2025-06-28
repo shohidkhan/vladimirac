@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Http\Controllers\web\Backend\CMR;
+namespace App\Http\Controllers\Web\Backend\CMR;
 
 use App\Http\Controllers\Controller;
 use App\Models\CMR;
