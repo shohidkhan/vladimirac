@@ -138,11 +138,13 @@ class SectorController extends Controller
     {
         //   dd($request->hasFile('icon'));
         $request->validate([
-            'title'=>'required|string|max:255',
+            'title' => ['required', 'regex:/^[a-zA-Z0-9\s]+$/'],
             'sub_title'=>'required|string|max:255',
             'icon'=>'nullable|image|mimes:jpeg,png,jpg,gif',
             'logo'=>'array|nullable',
             'logo.*'=>'image|mimes:jpeg,png,jpg,gif,svg,webp|max:2048',
+        ],[
+            'title.regex' => 'The title may only contain letters, numbers, and spaces.',
         ]);
 
 
