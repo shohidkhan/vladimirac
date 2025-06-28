@@ -150,6 +150,25 @@
                 </div>
 
                 <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.transport-restriction*') ? 'active' : '' }}"
+                        href="{{ route('admin.transport-restriction.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-circle-xmark" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Transport Restrictions</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.transport-regulation*') ? 'active' : '' }}"
+                        href="{{ route('admin.transport-regulation.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-gamepad" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Transport Regulation</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
                     <a class="menu-link {{ request()->routeIs('admin.sector*') ? 'active' : '' }}"
                         href="{{ route('admin.sector.index') }}">
                         <span class="menu-icon">

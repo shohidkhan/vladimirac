@@ -12,6 +12,8 @@ use App\Http\Controllers\web\Backend\Job\JobController;
 use App\Http\Controllers\Web\Backend\OurHistory\OurHistoryController;
 use App\Http\Controllers\Web\Backend\Sector\SectorController;
 use App\Http\Controllers\Web\Backend\Team\TeamController;
+use App\Http\Controllers\web\Backend\TransportRegulation\TransportRegulationController;
+use App\Http\Controllers\Web\Backend\TransportRestriction\TransportRestrictionController;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix('/cms')->name('admin.cms.')->group(function(){
@@ -80,3 +82,13 @@ Route::post('/sector/status/{id}', [SectorController::class, 'status'])->name('a
 Route::get('/company/delete/{id}',[SectorController::class,'companyDelete'])->name('admin.company.delete');
 Route::get('/company/edit/{id}',[SectorController::class,'companyEdit'])->name('admin.company.edit');
 Route::post('/company/update/{id}',[SectorController::class,'companyUpdate'])->name('admin.company.update');
+
+//Transport Restrictions Routes
+Route::resource('/transport-restriction',TransportRestrictionController::class)->names('admin.transport-restriction');
+Route::post('/transport-restriction/status/{id}', [TransportRestrictionController::class, 'status'])->name('admin.transport-restriction.status');
+
+//Transport Regulation routes
+
+Route::resource('/transport-regulation',TransportRegulationController::class)->names('admin.transport-regulation');
+Route::post('/transport-regulation/status/{id}', [TransportRegulationController::class, 'status'])->name('admin.transport-regulation.status');
+

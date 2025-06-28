@@ -32,5 +32,7 @@ class DatabaseSeeder extends Seeder
         $this->call(SectorSeeder::class);
         $this->call(CompanySeeder::class);
         $this->call(CountrySeeder::class);
+        $this->call(TransportRestrictionSeeder::class);
+        $this->call(TransportRegulationSeeder::class);
     }
 }

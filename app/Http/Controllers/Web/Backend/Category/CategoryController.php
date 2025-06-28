@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Web\Backend\Category;
 
 use App\Http\Controllers\Controller;
 use App\Models\Category;
+use Exception;
 use Illuminate\Http\Request;
 use Yajra\DataTables\DataTables;
 
@@ -112,14 +113,21 @@ class CategoryController extends Controller
      */
     public function destroy(string $id)
     {
-        $category= Category::findOrFail($id);
+        try{
+            $category= Category::findOrFail($id);
 
 
-        $category->delete();
-        return response()->json([
-            'success' => true,
-            'message' => 'category deleted successfully.',
-        ]);
+            $category->delete();
+            return response()->json([
+                'success' => true,
+                'message' => 'category deleted successfully.',
+            ]);
+        }catch(Exception $e){
+            return response()->json([
+                'success'=>false,
+                'message'=>$e->getMessage(),
+            ]);
+        }
     }
 
     public function  status($id){

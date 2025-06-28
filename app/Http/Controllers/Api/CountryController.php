@@ -13,7 +13,6 @@ class CountryController extends Controller
 
     public function index(){
         $countries=Country::select('id','name','code')->latest()->get();
-
-        return $this->success($countries,'All EU Countries.',422);
+        return $this->success($countries,'All EU Countries.',200);
     }
 }
