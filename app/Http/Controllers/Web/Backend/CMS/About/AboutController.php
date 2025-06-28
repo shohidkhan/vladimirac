@@ -44,6 +44,8 @@ class AboutController extends Controller
             $imageName = $data ? $data->image_url : null;
         }
 
+       
+
         // Update or create CMS entry
         CMS::updateOrCreate(
             ['page_name' => PageEnum::ABOUT, 'section_name' => SectionEnum::ABOUT],

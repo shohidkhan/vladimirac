@@ -125,7 +125,7 @@ class TransportRegulationController extends Controller
         $TransportRegulation->delete();
         return response()->json([
             'success' => true,
-            'message' => 'Member deleted successfully.',
+            'message' => 'Regulation deleted successfully.',
         ]);
     }
 

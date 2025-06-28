@@ -5,13 +5,16 @@ use App\Http\Controllers\Web\Backend\Award\AwardController;
 use App\Http\Controllers\Web\Backend\Blog\BlogController;
 use App\Http\Controllers\Web\Backend\Category\CategoryController;
 use App\Http\Controllers\Web\Backend\Certificate\CertificateController;
+use App\Http\Controllers\web\Backend\CMR\CMRController;
 use App\Http\Controllers\Web\Backend\CMS\About\AboutController;
 use App\Http\Controllers\Web\Backend\CMS\SAVA\SAVAController;
+use App\Http\Controllers\web\Backend\Compliance\ComplianceController;
 use App\Http\Controllers\Web\Backend\Contact\ContactController;
 use App\Http\Controllers\web\Backend\Job\JobController;
 use App\Http\Controllers\Web\Backend\OurHistory\OurHistoryController;
 use App\Http\Controllers\Web\Backend\Sector\SectorController;
 use App\Http\Controllers\Web\Backend\Team\TeamController;
+use App\Http\Controllers\Web\Backend\TransportNotice\TransportNoticeController;
 use App\Http\Controllers\web\Backend\TransportRegulation\TransportRegulationController;
 use App\Http\Controllers\Web\Backend\TransportRestriction\TransportRestrictionController;
 use Illuminate\Support\Facades\Route;
@@ -91,4 +94,18 @@ Route::post('/transport-restriction/status/{id}', [TransportRestrictionControlle
 
 Route::resource('/transport-regulation',TransportRegulationController::class)->names('admin.transport-regulation');
 Route::post('/transport-regulation/status/{id}', [TransportRegulationController::class, 'status'])->name('admin.transport-regulation.status');
+
+//compliance routes
+Route::resource('/compliance',ComplianceController::class)->names('admin.compliance');
+Route::post('/compliance/status/{id}', [ComplianceController::class, 'status'])->name('admin.compliance.status');
+//cmr convention routes
+Route::resource('/cmr',CMRController::class)->names('admin.cmr');
+Route::post('/cmr/status/{id}', [CMRController::class, 'status'])->name('admin.cmr.status');
+
+
+
+Route::resource('/transport-notice',TransportNoticeController::class)->names('admin.transport_notice');
+Route::post('/transport-notice/status/{id}', [TransportNoticeController::class, 'status'])->name('admin.transport_notice.status');
+
+
 

@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\TransportNotice;
 use App\Models\User;
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -34,5 +35,8 @@ class DatabaseSeeder extends Seeder
         $this->call(CountrySeeder::class);
         $this->call(TransportRestrictionSeeder::class);
         $this->call(TransportRegulationSeeder::class);
+        $this->call(ComplianceSeeder::class);
+        $this->call(CMRSeeder::class);
+        $this->call(TransportNoticeSeeder::class);
     }
 }

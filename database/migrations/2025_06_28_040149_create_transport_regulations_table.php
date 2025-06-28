@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('transport_regulations', function (Blueprint $table) {
             $table->id();
             $table->longText('description');
-             $table->enum('status', ['active','inactive'])->default('active');
+            $table->enum('status', ['active','inactive'])->default('active');
             $table->timestamps();
         });
     }

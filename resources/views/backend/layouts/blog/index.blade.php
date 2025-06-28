@@ -230,7 +230,7 @@
 
             // Delete Button
             function deleteItem(id) {
-                let url = '{{ route('admin.teams.destroy', ':id') }}';
+                let url = '{{ route('admin.blog.destroy', ':id') }}';
                 let csrfToken = '{{ csrf_token() }}';
                 $.ajax({
                     type: "DELETE",

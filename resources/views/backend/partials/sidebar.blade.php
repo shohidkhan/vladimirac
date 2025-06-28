@@ -167,6 +167,33 @@
                         <span class="menu-title">Transport Regulation</span>
                     </a>
                 </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.compliance*') ? 'active' : '' }}"
+                        href="{{ route('admin.compliance.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-shield-halved" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Compliance</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.cmr*') ? 'active' : '' }}"
+                        href="{{ route('admin.cmr.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-binoculars" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">CMR Convention</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.transport_notice*') ? 'active' : '' }}"
+                        href="{{ route('admin.transport_notice.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-check-double" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Transport Notice</span>
+                    </a>
+                </div>
 
                 <div class="menu-item">
                     <a class="menu-link {{ request()->routeIs('admin.sector*') ? 'active' : '' }}"

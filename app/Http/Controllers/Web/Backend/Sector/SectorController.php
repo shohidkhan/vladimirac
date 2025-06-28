@@ -24,7 +24,7 @@ class SectorController extends Controller
             return DataTables::of($data)
                 ->addIndexColumn()
 
-                ->editColumn('icon', function ($data) {
+                ->addColumn('icon', function ($data) {
                     $url = $data->icon;
                     if (! $url) {
                         return '<img class="img-fluid" src="' . asset('backend/images/placeholder/image_placeholder.png') . '" width="50" height="50">';
@@ -200,8 +200,11 @@ class SectorController extends Controller
     public function destroy(string $id)
     {
         $data=Sector::with('companies')->findOrFail($id);
-        if ($data->icon) {
-            unlink($data->icon);
+        if($data && $data->icon != null){
+            $previousImagePath = public_path($data->icon);
+            if (file_exists($previousImagePath)) {
+                unlink($previousImagePath);
+            }
         }
 
         $companies=$data->companies()->get();

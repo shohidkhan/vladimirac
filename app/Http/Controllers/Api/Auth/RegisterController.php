@@ -56,12 +56,11 @@ class RegisterController extends Controller {
         $rules = [
             'name'           => 'required|string|max:255',
             'email'          => 'required|email|unique:users,email',
-            'role'           => 'required|in:supplier,driver,user',
+            'role'           => 'nullable|in:supplier,driver,user',
             'password'       => [
                 'required',
                 'string',
                 'min:8',
-                'confirmed',
             ],
         ];
 
@@ -92,7 +91,7 @@ class RegisterController extends Controller {
             $user->name           = $request->input('name');
             $user->email          = $request->input('email');
             $user->password       = Hash::make($request->input('password'));
-            $user->role           = $request->input('role');
+            // $user->role           = $request->input('role');
             $user->email_verified_at = now();
 
             $user->save();
