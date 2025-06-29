@@ -122,6 +122,15 @@
                     </a>
                 </div>
                 <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.shipping_rate.*') ? 'active' : '' }}"
+                        href="{{ route('admin.shipping_rate.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Shipping Rates</span>
+                    </a>
+                </div>
+                <div class="menu-item">
                     <a class="menu-link {{ request()->routeIs('admin.job.*') ? 'active' : '' }}"
                         href="{{ route('admin.job.index') }}">
                         <span class="menu-icon">

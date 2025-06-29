@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Api\Blog\BlogController;
+use App\Http\Controllers\Api\CalculateShippingPriceController;
 use App\Http\Controllers\Api\Certification\CertificationController;
 use App\Http\Controllers\Api\CMR\CMRController;
 use App\Http\Controllers\Api\CMS\AboutController;
@@ -51,3 +52,7 @@ Route::get('/transport-restriction',[TransportRestrictionController::class,'getT
 Route::get('/transport-regulation',[TransportRegulationController::class,'getTransportRegulationData']);
 Route::get('/cmr-convention',[CMRController::class,'index']);
 Route::get('/transport-notice',[TransportNoticeController::class,'index']);
+
+
+
+Route::post('/calculate_shipping_price',[CalculateShippingPriceController::class,'calculateShippingPrice'])->middleware('jwt.verify');

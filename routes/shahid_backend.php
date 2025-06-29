@@ -13,6 +13,7 @@ use App\Http\Controllers\Web\Backend\Contact\ContactController;
 use App\Http\Controllers\Web\Backend\Job\JobController;
 use App\Http\Controllers\Web\Backend\OurHistory\OurHistoryController;
 use App\Http\Controllers\Web\Backend\Sector\SectorController;
+use App\Http\Controllers\Web\Backend\ShippingRateController;
 use App\Http\Controllers\Web\Backend\Team\TeamController;
 use App\Http\Controllers\Web\Backend\TransportNotice\TransportNoticeController;
 use App\Http\Controllers\Web\Backend\TransportRegulation\TransportRegulationController;
@@ -109,3 +110,7 @@ Route::post('/transport-notice/status/{id}', [TransportNoticeController::class, 
 
 
 
+//shipments rates routes
+
+Route::resource('/shipping_rate',ShippingRateController::class)->names('admin.shipping_rate');
+Route::post('/shipping_rate/status/{id}', [ShippingRateController::class, 'status'])->name('admin.shipping_rate.status');
