@@ -1,55 +1,24 @@
 @extends('backend.app')
-
-@section('title', 'Social Media settings')
-
-@push('style')
-    <style>
-        .drop-custom {
-            border-top-left-radius: 6px;
-            border-bottom-left-radius: 6px;
-            padding: 15px;
-            border: 1px solid #4CAF50;
-            color: #313131;
-            transition: all 0.3s ease;
-        }
-
-        .drop-custom:hover {
-            background-color: #414241;
-            color: white;
-        }
-
-        .btn {
-            font-size: 16px;
-            transition: all 0.3s ease;
-        }
-
-        .btn:hover {
-            transform: scale(1.1);
-        }
-    </style>
-@endpush
-
+@section('title', 'Social link')
 @section('content')
     <!--begin::Toolbar-->
     <div class="toolbar" id="kt_toolbar">
-        <div class="flex-wrap container-fluid d-flex flex-stack flex-sm-nowrap">
+        <div class=" container-fluid  d-flex flex-stack flex-wrap flex-sm-nowrap">
             <!--begin::Info-->
-            <div class="flex-wrap d-flex flex-column align-items-start justify-content-center me-2">
+            <div class="d-flex flex-column align-items-start justify-content-center flex-wrap me-2">
                 <!--begin::Title-->
-                <h1 class="my-1 text-dark fw-bold fs-2">
+                <h1 class="text-dark fw-bold my-1 fs-2">
                     Dashboard <small class="text-muted fs-6 fw-normal ms-1"></small>
                 </h1>
                 <!--end::Title-->
 
                 <!--begin::Breadcrumb-->
-                <ul class="my-1 breadcrumb fw-semibold fs-base">
+                <ul class="breadcrumb fw-semibold fs-base my-1">
                     <li class="breadcrumb-item text-muted">
-                        <a href="{{ route('admin.dashboard') }}" class="text-muted text-hover-primary">
-                            Home </a>
+                        <a href="{{ route('admin.dashboard') }}" class="text-muted text-hover-primary"> Home </a>
                     </li>
 
-                    <li class="breadcrumb-item text-muted"> Setting </li>
-                    <li class="breadcrumb-item text-muted"> Social Media </li>
+                    <li class="breadcrumb-item text-muted"> Social Link </li>
 
                 </ul>
                 <!--end::Breadcrumb-->
@@ -59,165 +28,214 @@
     </div>
     <!--end::Toolbar-->
 
-    <div class="container-fluid">
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="mb-4 card-style">
-                    <form action="{{ route('social.update') }}" method="POST">
-                        @csrf
-                        <div style="display: flex;justify-content: end;margin-bottom: 10px;">
-                            <button class="btn btn-success" type="button" onclick="addSocialField()"
-                                style="font-weight: 900" title="Add a new social media field">Add</button>
-                        </div>
-                        <div id="social_media_container">
-                            @foreach ($social_link as $index => $link)
-                                <div class="mb-3 social_media input-group dropdown">
-                                    <input type="hidden" name="social_media_id[]" value="{{ $link->id }}">
-                                    <select class="border dropdown-toggle" name="social_media[]"
-                                        value="@isset($social_link){{ $link->social_media }}@endisset"
-                                        title="Select a social media platform">
-                                        <option class="dropdown-item">Select Social</option>
-                                        <option class="dropdown-item" value="facebook"
-                                            {{ $link->social_media == 'facebook' ? 'selected' : '' }}>Facebook
-                                        </option>
-                                        <option class="dropdown-item" value="twitter"
-                                            {{ $link->social_media == 'twitter' ? 'selected' : '' }}>Twitter
-                                        </option>
-                                        <option class="dropdown-item" value="skype"
-                                            {{ $link->social_media == 'skype' ? 'selected' : '' }}>Skype
-                                        </option>
-                                        <option class="dropdown-item" value="instagram"
-                                            {{ $link->social_media == 'instagram' ? 'selected' : '' }}>Instagram
-                                        </option>
-                                        {{-- <option class="dropdown-item" value="youtube"
-                                            {{ $link->social_media == 'youtube' ? 'selected' : '' }}>YouTube
-                                        </option>
-                                        <option class="dropdown-item" value="threads"
-                                            {{ $link->social_media == 'threads' ? 'selected' : '' }}>Threads
-                                        </option> --}}
-                                    </select>
-                                    <input type="url" class="form-control" aria-label="Text input with dropdown button"
-                                        name="profile_link[]"
-                                        value="@isset($social_link){{ $link->profile_link }}@endisset"
-                                        placeholder="Enter the profile link here">
-                                    <button class="btn btn-secondary removeSocialBtn" type="button"
-                                        onclick="removeSocialField(this)" style="font-weight: 900"
-                                        data-id="{{ $link->id }}" title="Remove this social media field">Remove</button>
-                                </div>
-                            @endforeach
-                        </div>
+    <section>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <div class="bg-white p-5">
+                        <div class="d-flex justify-content-start mb-5">
+                            <a href="{{ route('social.create') }}" class="btn btn-primary">Add social media
 
-                        <div class="mt-4 col-12">
-                            <button type="submit" class="btn btn-primary" title="Submit the form">Submit</button>
-                            <a href="{{ route('admin.dashboard') }}" class="btn btn-danger me-2"
-                                title="Cancel and go back to the dashboard">Cancel</a>
+                            </a>
                         </div>
-                    </form>
+                        <div class="table-wrapper table-responsive mt-5">
+                            <table id="data-table" class="table table-bordered mt-5">
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>Social Media Name</th>
+                                        <th>Social Media icon</th>
+                                        <th>Social Media Link</th>
+                                        <th class="text-center">Status</th>
+                                        <th class="text-center">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {{-- Dynamic Data --}}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-@endsection
-
-@push('script')
-    <script>
-        let socialFieldsCount = $('#social_media_container .social_media').length;
-
-        function addSocialField() {
-            const socialFieldsContainer = document.getElementById("social_media_container");
-
-            if (socialFieldsCount < 4) {
-                const newSocialField = document.createElement("div");
-                newSocialField.className = "social_media input-group mb-3";
-                newSocialField.innerHTML =
-                    `
-            <select class="dropdown-toggle drop-custom" name="social_media[]">
-                <option class="dropdown-item">Select Social</option>
-                <option class="dropdown-item" value="facebook">Facebook</option>
-                <option class="dropdown-item" value="twitter">Twitter</option>
-                <option class="dropdown-item" value="skype">skype</option>
-                <option class="dropdown-item" value="instagram">Instagram</option>
-            </select>
-            <input type="url" class="form-control" aria-label="Text input with dropdown button" name="profile_link[]">
-            <button class="btn btn-outline-secondary" type="button" onclick="removeSocialField(this)" style="font-weight: 900">Remove</button>`;
-
-                socialFieldsContainer.appendChild(newSocialField);
-                socialFieldsCount++;
-                document.querySelectorAll('select[name="social_media[]"]').forEach(selectElement => {
-                    selectElement.removeEventListener('change',
-                        checkForDuplicateSocialMedia);
-                    selectElement.addEventListener('change', checkForDuplicateSocialMedia);
-                });
-            } else {
-                Swal.fire({
-                    icon: "error",
-                    title: "Oops...",
-                    text: "You can only add Four social links fields!",
-                });
-            }
-        }
+    </section>
 
 
-        function removeSocialField(button) {
-            const socialField = button.parentElement;
-            socialField.remove();
-            socialFieldsCount--;
-            checkForDuplicateSocialMedia();
-        }
-
-        function checkForDuplicateSocialMedia() {
-            const allSelections = document.querySelectorAll('select[name="social_media[]"]');
-            const allValues = Array.from(allSelections).map(select => select.value);
-            const hasDuplicate = allValues.some((value, index) => allValues.indexOf(value) !== index && value !==
-                "Select Social");
-
-            if (hasDuplicate) {
-                swal.fire("You cannot add the same social media platform more than once.");
-                Swal.fire({
-                    icon: "error",
-                    title: "Oops...",
-                    text: "You cannot add the same social media platform more than once.",
-                });
-                allSelections.forEach(selectElement => {
-                    if (allValues.filter(value => value === selectElement.value).length > 1) {
-                        selectElement.value = "";
+    @push('script')
+        <script type="text/javascript">
+            $(function() {
+                $.ajaxSetup({
+                    headers: {
+                        "X-CSRF-TOKEN": $('meta[name="csrf-token"]').attr("content"),
                     }
                 });
-            }
-        }
 
-        window.removeSocialField = function(button) {
-            const socialLinkId = $(button).data('id');
+                if (!$.fn.DataTable.isDataTable('#data-table')) {
+                    let dTable = $('#data-table').DataTable({
+                        order: [],
+                        lengthMenu: [
+                            [10, 25, 50, 100, -1],
+                            [10, 25, 50, 100, "All"]
+                        ],
+                        processing: true,
+                        responsive: true,
+                        serverSide: true,
 
-            $.ajax({
-                headers: {
-                    'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
-                },
-                type: 'DELETE',
-                url: '{{ route('social.delete', '') }}/' + socialLinkId,
-                data: {
-                    _token: '{{ csrf_token() }}'
-                },
-                success: function(response) {
-                    $(button).closest('.social_media').remove();
-                    socialFieldsCount--;
-                    if (response.success === true) {
+                        language: {
+                            processing: `<div class="text-center">
+                                <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                                <span class="visually-hidden">Loading...</span>
+                            </div>
+                                </div>`
+                        },
 
-                        toastr.error(response.message);
-                    } else if (response.errors) {
-                        toastr.error(response.errors[0]);
-                    } else {
-                        toastr.error(response.message);
-                    }
-                },
-                error: function(xhr, status, error) {
-                    Swal.fire({
-                        icon: "error",
-                        title: "Oops...",
-                        text: "Something went wrong. Please try again.",
+                        scroller: {
+                            loadingIndicator: false
+                        },
+                        pagingType: "full_numbers",
+                        dom: "<'row justify-content-between table-topbar'<'col-md-2 col-sm-4 px-0'l><'col-md-2 col-sm-4 px-0'f>>tipr",
+                        ajax: {
+                            url: "{{ route('social.index') }}",
+                            type: "get",
+                        },
+
+                        columns: [{
+                                data: 'DT_RowIndex',
+                                name: 'DT_RowIndex',
+                                orderable: false,
+                                searchable: false
+                            },
+                            {
+                                data: 'social_media',
+                                name: 'social_media',
+                                orderable: true,
+                                searchable: true
+                            },
+                            {
+                                data: 'social_media_icon',
+                                name: 'social_media_icon',
+                                orderable: true,
+                                searchable: true
+                            },
+                            {
+                                data: 'profile_link',
+                                name: 'profile_link',
+                                orderable: true,
+                                searchable: true
+                            },
+                            {
+                                data: 'status',
+                                name: 'status',
+                                orderable: false,
+                                searchable: true
+                            },
+                            {
+                                data: 'action',
+                                name: 'action',
+                                orderable: false,
+                                searchable: false
+                            },
+                        ],
                     });
+
+                    // dTable.buttons().container().appendTo('#file_exports');
+                    // new DataTable('#example', {
+                    //     responsive: true
+                    // });
                 }
             });
-        };
-    </script>
-@endpush
+
+            // Status Change Confirm Alert
+            function showStatusChangeAlert(id) {
+                event.preventDefault();
+
+                Swal.fire({
+                    title: 'Are you sure?',
+                    text: 'You want to update the status?',
+                    icon: 'info',
+                    showCancelButton: true,
+                    confirmButtonText: 'Yes',
+                    cancelButtonText: 'No',
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        statusChange(id);
+                    }
+                });
+            }
+
+            // Status Change
+            function statusChange(id) {
+                let url = '{{ route('social.status', ':id') }}';
+                $.ajax({
+                    type: "POST",
+                    url: url.replace(':id', id),
+                    success: function(resp) {
+                        console.log(resp);
+                        // Reloade DataTable
+                        $('#data-table').DataTable().ajax.reload();
+                        if (resp.success === true) {
+                            // show toast message
+                            toastr.success(resp.message);
+                        } else if (resp.errors) {
+                            toastr.error(resp.errors[0]);
+                        } else {
+                            toastr.error(resp.message);
+                        }
+                    },
+                    error: function(error) {
+                        // location.reload();
+                    }
+                });
+            }
+
+            // delete Confirm
+            function showDeleteConfirm(id) {
+                event.preventDefault();
+                Swal.fire({
+                    title: 'Are you sure you want to delete this record?',
+                    text: 'If you delete this, it will be gone forever.',
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonColor: '#3085d6',
+                    cancelButtonColor: '#d33',
+                    confirmButtonText: 'Yes, delete it!',
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        deleteItem(id);
+                    }
+                });
+            }
+
+            // Delete Button
+            function deleteItem(id) {
+                let url = '{{ route('social.delete', ':id') }}';
+                let csrfToken = '{{ csrf_token() }}';
+                $.ajax({
+                    type: "DELETE",
+                    url: url.replace(':id', id),
+                    headers: {
+                        'X-CSRF-TOKEN': csrfToken
+                    },
+                    success: function(resp) {
+                        console.log(resp);
+                        // Reloade DataTable
+                        $('#data-table').DataTable().ajax.reload();
+                        if (resp.success === true) {
+                            // show toast message
+                            toastr.success(resp.message);
+
+                        } else if (resp.errors) {
+                            toastr.error(resp.errors[0]);
+                        } else {
+                            toastr.error(resp.message);
+                        }
+                    },
+                    error: function(error) {
+                        // location.reload();
+                    }
+                })
+            }
+        </script>
+    @endpush
+@endsection

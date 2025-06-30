@@ -37,7 +37,9 @@ class SystemSettingController extends Controller {
             'copyright_text' => 'nullable|string',
             'logo'           => 'nullable|image|mimes:png,jpg,jpeg,svg|max:2048',
             'favicon'        => 'nullable|image|mimes:png,jpg,jpeg,svg|max:2048',
-            'description'    => 'nullable|string',
+            'address'    => 'nullable|string',
+            'phone'    => 'nullable|string',
+            'opening_time'    => 'nullable|string',
         ]);
 
         if ($validator->fails()) {
@@ -52,7 +54,9 @@ class SystemSettingController extends Controller {
             $setting->copyright_text = $request->copyright_text;
             $setting->logo           = $request->logo;
             $setting->favicon        = $request->favicon;
-            $setting->description    = $request->description;
+            $setting->address    = $request->address;
+            $setting->phone    = $request->phone;
+            $setting->opening_time    = $request->opening_time;
 
             if ($request->hasFile('logo')) {
                 $setting->logo = uploadImage($request->file('logo'), 'logos');
@@ -83,8 +87,8 @@ class SystemSettingController extends Controller {
 
             $setting->save();
             return back()->with('t-success', 'Updated successfully');
-        } catch (Exception) {
-            return back()->with('t-error', 'Failed to update');
+        } catch (Exception $e) {
+            return back()->with('t-error', $e->getMessage());
         }
     }
 }

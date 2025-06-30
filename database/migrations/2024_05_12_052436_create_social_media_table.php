@@ -12,7 +12,9 @@ return new class extends Migration {
         Schema::create('social_media', function (Blueprint $table) {
             $table->id();
             $table->string('social_media')->nullable();
+            $table->string('social_media_icon')->nullable();
             $table->string('profile_link')->nullable();
+            $table->enum('status',['active','inactive'])->default('active');
             $table->timestamps();
             $table->softDeletes();
         });

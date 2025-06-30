@@ -33,8 +33,17 @@ Route::controller(MailSettingController::class)->group(function () {
 //! Route for SocialMediaController
 Route::controller(SocialMediaController::class)->group(function () {
     Route::get('/social-media', 'index')->name('social.index');
-    Route::post('/social-media', 'update')->name('social.update');
+
+    Route::get('/social/create','create')->name('social.create');
+    Route::post('/social/store','store')->name('social.store');
+
+
+    Route::get('/social/edit/{id}','edit')->name('social.edit');
+    Route::post('/social/update/{id}','update')->name('social.update');
+
+    // Route::post('/social-media', 'update')->name('social.update');
     Route::delete('/social-media/{id}', 'destroy')->name('social.delete');
+    Route::post('/social/status/{id}', 'status')->name('social.status');
 });
 
 //! Route for Dynamic page Controller

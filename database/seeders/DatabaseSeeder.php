@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\ShippingRate;
 use App\Models\TransportNotice;
 use App\Models\User;
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
@@ -38,5 +39,6 @@ class DatabaseSeeder extends Seeder
         $this->call(ComplianceSeeder::class);
         $this->call(CMRSeeder::class);
         $this->call(TransportNoticeSeeder::class);
+        $this->call(ShippingRateSeeder::class);
     }
 }

@@ -17,7 +17,9 @@ return new class extends Migration {
             $table->string('copyright_text')->nullable();
             $table->string('logo')->nullable();
             $table->string('favicon')->nullable();
-            $table->longText('description')->nullable();
+            $table->string('address')->nullable();
+            $table->string('opening_time')->nullable();
+            $table->string('phone')->nullable();
             $table->timestamps();
             $table->softDeletes();
         });

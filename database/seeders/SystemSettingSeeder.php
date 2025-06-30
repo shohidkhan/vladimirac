@@ -21,8 +21,10 @@ class SystemSettingSeeder extends Seeder
                 'system_name'    => 'Laravel Stater Kit',
                 'copyright_text' => 'Copyright © 2017 - 2024 DESIGN AND DEVELOPED BY ❤️',
                 'logo'           => 'backend/images/logo.png',
+                'phone'=>'Spain Contract : +34 935 16 71 71',
                 'favicon'        => 'backend/images/logo.png',
-                'description'    => 'The Description',
+                'opening_time'=>'Mon-Fri: 9:00 - 18:00',
+                'address'    => 'Carrer del Empordá 1-7, 08211 Castellar del Valles',
                 'created_at'     => Carbon::now(),
             ],
         ]);

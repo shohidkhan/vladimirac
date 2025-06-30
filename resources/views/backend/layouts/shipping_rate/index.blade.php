@@ -130,18 +130,19 @@
                                 orderable: true,
                                 searchable: true
                             },
+                             {
+                                data: 'load_postal_code',
+                                name: 'load_postal_code',
+                                orderable: true,
+                                searchable: true
+                            },
                             {
                                 data: 'unload_postal_code',
                                 name: 'unload_postal_code',
                                 orderable: true,
                                 searchable: true
                             },
-                            {
-                                data: 'load_postal_code',
-                                name: 'load_postal_code',
-                                orderable: true,
-                                searchable: true
-                            },
+
                             {
                                 data: 'max_weight_ton',
                                 name: 'max_weight_ton',

@@ -97,6 +97,45 @@
                                         @enderror
                                     </div>
                                 </div>
+                                <div class="col-md-6 mt-4">
+                                    <div class="input-style-1">
+                                        <label for="address">office Address </label>
+                                        <input type="text" placeholder="Enter Office Address" id="address"
+                                            class="form-control @error('address') is-invalid @enderror"
+                                            name="address" value="{{ $setting->address ?? '' }}" />
+                                        @error('address')
+                                            <span class="invalid-feedback" role="alert">
+                                                <strong>{{ $message }}</strong>
+                                            </span>
+                                        @enderror
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-4">
+                                    <div class="input-style-1">
+                                        <label for="phone">office Phone </label>
+                                        <input type="text" placeholder="Enter Office phone" id="phone"
+                                            class="form-control @error('phone') is-invalid @enderror"
+                                            name="phone" value="{{ $setting->phone ?? '' }}" />
+                                        @error('phone')
+                                            <span class="invalid-feedback" role="alert">
+                                                <strong>{{ $message }}</strong>
+                                            </span>
+                                        @enderror
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-4">
+                                    <div class="input-style-1">
+                                        <label for="opening_time">Office Opening Time </label>
+                                        <input type="text" placeholder="Enter Office Opening Time" id="opening_time"
+                                            class="form-control @error('opening_time') is-invalid @enderror"
+                                            name="opening_time" value="{{ $setting->opening_time ?? '' }}" />
+                                        @error('opening_time')
+                                            <span class="invalid-feedback" role="alert">
+                                                <strong>{{ $message }}</strong>
+                                            </span>
+                                        @enderror
+                                    </div>
+                                </div>
                             </div>
 
                             <div class="row">
@@ -129,22 +168,7 @@
                                 </div>
                             </div>
 
-                            <div class="row">
-                                <div class="col-12 mt-4">
-                                    <div class="input-style-1">
-                                        <label for="description">About System:</label>
-                                        <textarea placeholder="Type here..." id="description" name="description"
-                                            class="form-control @error('description') is-invalid @enderror">
-                                            {{ $setting->description ?? '' }}
-                                        </textarea>
-                                        @error('description')
-                                            <span class="invalid-feedback" role="alert">
-                                                <strong>{{ $message }}</strong>
-                                            </span>
-                                        @enderror
-                                    </div>
-                                </div>
-                            </div>
+
 
                             <div class="col-12 mt-4">
                                 <button type="submit" class="btn btn-primary">Submit</button>

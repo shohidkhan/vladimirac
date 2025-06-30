@@ -23,8 +23,7 @@ return new class extends Migration
             $table->string('resume');
             $table->string('position');
             $table->boolean('agree_privacy_policy');
-            $table->enum('status',['pending','shortlisted','reject','confirm'])->default('pending')
-            ;
+            $table->enum('status',['pending','shortlisted','reject','confirm'])->default('pending');
             $table->timestamps();
         });
     }
