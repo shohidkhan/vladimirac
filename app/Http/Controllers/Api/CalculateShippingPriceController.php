@@ -4,8 +4,10 @@ namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
 use App\Models\ShippingRate;
+use App\Models\ShippingResult;
 use App\Services\ShippingCalculatorService;
 use App\Traits\ApiResponse;
+use Exception;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator ;
 
@@ -33,7 +35,8 @@ class CalculateShippingPriceController extends Controller
         }
 
 
-        $loadCountry=ShippingRate::where('load_country_id',$request->load_country_id)->first();
+      try{
+              $loadCountry=ShippingRate::where('load_country_id',$request->load_country_id)->first();
         if(!$loadCountry){
             return $this->error([],'Not found the load country in this system.',422);
         }
@@ -53,6 +56,18 @@ class CalculateShippingPriceController extends Controller
             return $this->error([],'Not found the load postal code in this system.',422);
         }
 
+
+        $ShippingResult=ShippingResult::where('shipping_date',$request->shipping_date)
+                        ->where('unload_postal_code',$request->unload_postal_code)
+                        ->where('load_postal_code',$request->load_postal_code)
+                        ->exists();
+
+        // return $ShippingResult;
+
+        if($ShippingResult){
+            return $this->error([],"Already has a shipping on $request->shipping_date  from this load postal code $request->load_postal_code to $request->unload_postal_code unload postal code.",422);
+        }
+
         $payload=[
             'load_country_id'=>$request->load_country_id,
             'load_postal_code'=>$request->load_postal_code,
@@ -70,6 +85,9 @@ class CalculateShippingPriceController extends Controller
         $result = $calculator->calculate($payload);
 
         return $this->success($result,'Shipping calculated.',200);
+      }catch(Exception $e){
+        return $this->error([],$e->getMessage(),422);
+      }
 
 
 

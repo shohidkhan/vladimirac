@@ -52,7 +52,8 @@ class ShippingCalculatorService{
 
         // return $basePrice;
 
-        if (!empty($data['is_adr'])) {
+        if ($data['is_ard'] == 1) {
+            // return "Adr ani";
             $basePrice *= 1.20; // Add 20% ADR
         }
 
@@ -62,11 +63,14 @@ class ShippingCalculatorService{
         // return $data['is_ard'];
         ShippingResult::create([
             'shipping_date'=>$data['shipping_date'],
+            'unload_postal_code' =>$data['unload_postal_code'],
+            'load_postal_code' =>$data['load_postal_code'],
             'transport_type'=>$data['transport_type'],
             'is_ard' => $data['is_ard'] ? 1:0,
             'estimated_time'=>$rate->estimated_time,
             'total_price'=>$withTax,
         ]);
+        $withTax = round($withTax, 2);
 
         return [
             'estimated_price'=>$withTax,
