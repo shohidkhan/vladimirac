@@ -19,8 +19,17 @@ class ShippingCalculatorService{
         //     'grossWeightTon'=>$grossWeightTon,
         //     'volumeWeightTon'=>$volumeWeightTon
         // ];
+
+
+        // $rate = ShippingRate::where('max_weight_ton', '>=', $maxWeightTon)
+        //     ->where('ldm', '>=', $ldmWeightTon)
+        //     ->get();
+    //     $rate = ShippingRate::where('load_country_id', $data['load_country_id'])
+    //                             ->where('unload_country_id', $data['unload_country_id'])
+    //                             ->where('unload_postal_code', $data['unload_postal_code'])->get();
+
+    // return $rate;
         $rate = ShippingRate::where('load_country_id', $data['load_country_id'])
-                                ->where('unload_country_id', $data['unload_country_id'])
                                 ->where('unload_country_id', $data['unload_country_id'])
                                 ->where('load_postal_code', $data['load_postal_code'])
                                 ->where('unload_postal_code', $data['unload_postal_code'])
@@ -75,6 +84,10 @@ class ShippingCalculatorService{
         return [
             'estimated_price'=>$withTax,
             'estimated_time'=>$rate->estimated_time,
+
+            'maxWeightTon'=>$maxWeightTon,
+            'ldmWeightTon'=>$ldmWeightTon,
+            'rate'=>$rate,
         ];
     }
 

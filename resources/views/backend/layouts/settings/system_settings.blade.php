@@ -99,7 +99,7 @@
                                 </div>
                                 <div class="col-md-6 mt-4">
                                     <div class="input-style-1">
-                                        <label for="address">office Address </label>
+                                        <label for="address">office Address One</label>
                                         <input type="text" placeholder="Enter Office Address" id="address"
                                             class="form-control @error('address') is-invalid @enderror"
                                             name="address" value="{{ $setting->address ?? '' }}" />
@@ -112,7 +112,20 @@
                                 </div>
                                 <div class="col-md-6 mt-4">
                                     <div class="input-style-1">
-                                        <label for="phone">office Phone </label>
+                                        <label for="address2">office Address Two </label>
+                                        <input type="text" placeholder="Enter Office Address" id="address2"
+                                            class="form-control @error('address2') is-invalid @enderror"
+                                            name="address2" value="{{ $setting->address2 ?? '' }}" />
+                                        @error('address2')
+                                            <span class="invalid-feedback" role="alert">
+                                                <strong>{{ $message }}</strong>
+                                            </span>
+                                        @enderror
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-4">
+                                    <div class="input-style-1">
+                                        <label for="phone">office Phone One</label>
                                         <input type="text" placeholder="Enter Office phone" id="phone"
                                             class="form-control @error('phone') is-invalid @enderror"
                                             name="phone" value="{{ $setting->phone ?? '' }}" />
@@ -125,11 +138,65 @@
                                 </div>
                                 <div class="col-md-6 mt-4">
                                     <div class="input-style-1">
-                                        <label for="opening_time">Office Opening Time </label>
+                                        <label for="phone2">office Phone Two</label>
+                                        <input type="text" placeholder="Enter Office phone" id="phon2"
+                                            class="form-control @error('phone2') is-invalid @enderror"
+                                            name="phone2" value="{{ $setting->phone2 ?? '' }}" />
+                                        @error('phone2')
+                                            <span class="invalid-feedback" role="alert">
+                                                <strong>{{ $message }}</strong>
+                                            </span>
+                                        @enderror
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-4">
+                                    <div class="input-style-1">
+                                        <label for="opening_time">Opening Time one for Address one</label>
                                         <input type="text" placeholder="Enter Office Opening Time" id="opening_time"
                                             class="form-control @error('opening_time') is-invalid @enderror"
                                             name="opening_time" value="{{ $setting->opening_time ?? '' }}" />
                                         @error('opening_time')
+                                            <span class="invalid-feedback" role="alert">
+                                                <strong>{{ $message }}</strong>
+                                            </span>
+                                        @enderror
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-4">
+                                    <div class="input-style-1">
+                                        <label for="opening_time2">Opening Time two for Address one</label>
+                                        <input type="text" placeholder="Enter Office Opening Time" id="opening_time2"
+                                            class="form-control @error('opening_time2') is-invalid @enderror"
+                                            name="opening_time2" value="{{ $setting->opening_time2 ?? '' }}" />
+                                        @error('opening_time2')
+                                            <span class="invalid-feedback" role="alert">
+                                                <strong>{{ $message }}</strong>
+                                            </span>
+                                        @enderror
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 mt-4">
+                                    <div class="input-style-1">
+                                        <label for="opening_time3">Opening Time One for Address one</label>
+                                        <input type="text" placeholder="Enter Office Opening Time" id="opening_time3"
+                                            class="form-control @error('opening_time3') is-invalid @enderror"
+                                            name="opening_time3" value="{{ $setting->opening_time3 ?? '' }}" />
+                                        @error('opening_time3')
+                                            <span class="invalid-feedback" role="alert">
+                                                <strong>{{ $message }}</strong>
+                                            </span>
+                                        @enderror
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 mt-4">
+                                    <div class="input-style-1">
+                                        <label for="opening_time4">Opening Time One for Address Two</label>
+                                        <input type="text" placeholder="Enter Office Opening Time" id="opening_time4"
+                                            class="form-control @error('opening_time4') is-invalid @enderror"
+                                            name="opening_time4" value="{{ $setting->opening_time4 ?? '' }}" />
+                                        @error('opening_time4')
                                             <span class="invalid-feedback" role="alert">
                                                 <strong>{{ $message }}</strong>
                                             </span>

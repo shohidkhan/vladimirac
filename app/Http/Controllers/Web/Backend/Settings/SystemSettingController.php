@@ -40,6 +40,12 @@ class SystemSettingController extends Controller {
             'address'    => 'nullable|string',
             'phone'    => 'nullable|string',
             'opening_time'    => 'nullable|string',
+
+            'address2'    => 'nullable|string',
+            'phone2'    => 'nullable|string',
+            'opening_time2'    => 'nullable|string',
+            'opening_time3'    => 'nullable|string',
+            'opening_time4'    => 'nullable|string',
         ]);
 
         if ($validator->fails()) {
@@ -54,9 +60,15 @@ class SystemSettingController extends Controller {
             $setting->copyright_text = $request->copyright_text;
             $setting->logo           = $request->logo;
             $setting->favicon        = $request->favicon;
+
             $setting->address    = $request->address;
+            $setting->address2    = $request->address2;
             $setting->phone    = $request->phone;
+            $setting->phone2    = $request->phone2;
             $setting->opening_time    = $request->opening_time;
+            $setting->opening_time2    = $request->opening_time2;
+            $setting->opening_time4    = $request->opening_time4;
+            $setting->opening_time3    = $request->opening_time3;
 
             if ($request->hasFile('logo')) {
                 $setting->logo = uploadImage($request->file('logo'), 'logos');

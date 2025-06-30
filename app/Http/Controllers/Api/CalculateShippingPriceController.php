@@ -57,16 +57,16 @@ class CalculateShippingPriceController extends Controller
         }
 
 
-        $ShippingResult=ShippingResult::where('shipping_date',$request->shipping_date)
-                        ->where('unload_postal_code',$request->unload_postal_code)
-                        ->where('load_postal_code',$request->load_postal_code)
-                        ->exists();
+        // $ShippingResult=ShippingResult::where('shipping_date',$request->shipping_date)
+        //                 ->where('unload_postal_code',$request->unload_postal_code)
+        //                 ->where('load_postal_code',$request->load_postal_code)
+        //                 ->exists();
 
         // return $ShippingResult;
 
-        if($ShippingResult){
-            return $this->error([],"Already has a shipping on $request->shipping_date  from this load postal code $request->load_postal_code to $request->unload_postal_code unload postal code.",422);
-        }
+        // if($ShippingResult){
+        //     return $this->error([],"Already has a shipping on $request->shipping_date  from this load postal code $request->load_postal_code to $request->unload_postal_code unload postal code.",422);
+        // }
 
         $payload=[
             'load_country_id'=>$request->load_country_id,
