@@ -12,7 +12,7 @@ class TransportRestrictionController extends Controller
     use ApiResponse;
 
     public function getTransportRestrictionData(Request $request){
-        $getTransportRestrictionData = TransportRestriction::select('id', 'country_id', 'description')
+        $getTransportRestrictionData = TransportRestriction::select('id', 'country_id', 'description')->with('country:id,name')
         ->when($request->filled('country_id'), function ($query) use ($request) {
             $query->where('country_id', $request->country_id);
         })
