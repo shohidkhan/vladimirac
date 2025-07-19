@@ -121,13 +121,31 @@
                         <span class="menu-title">Blog</span>
                     </a>
                 </div>
-                <div class="menu-item">
-                    <a class="menu-link {{ request()->routeIs('admin.shipping_rate.*') ? 'active' : '' }}"
-                        href="{{ route('admin.shipping_rate.index') }}">
+                {{-- <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.annex_rate.*') ? 'active' : '' }}"
+                        href="{{ route('admin.annex_rate.index') }}">
                         <span class="menu-icon">
                             <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
                         </span>
-                        <span class="menu-title">Shipping Rates</span>
+                        <span class="menu-title">Annex Rate</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.deviation.index') ? 'active' : '' }}"
+                        href="{{ route('admin.deviation.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Deviation</span>
+                    </a> --}}
+                {{-- </div> --}}
+                  <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.loading_zone.*') ? 'active' : '' }}"
+                        href="{{ route('admin.loading_zone.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Loading Zones</span>
                     </a>
                 </div>
                 <div class="menu-item">

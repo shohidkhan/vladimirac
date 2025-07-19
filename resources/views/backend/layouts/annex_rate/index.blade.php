@@ -1,5 +1,5 @@
 @extends('backend.app')
-@section('title', 'Shipping rates')
+@section('title', 'Annex Rates')
 @section('content')
     <!--begin::Toolbar-->
     <div class="toolbar" id="kt_toolbar">
@@ -18,7 +18,7 @@
                         <a href="{{ route('admin.dashboard') }}" class="text-muted text-hover-primary"> Home </a>
                     </li>
 
-                    <li class="breadcrumb-item text-muted"> Shipping rates </li>
+                    <li class="breadcrumb-item text-muted"> Annex Rates </li>
 
                 </ul>
                 <!--end::Breadcrumb-->
@@ -34,22 +34,18 @@
                 <div class="col-12">
                     <div class="bg-white p-5">
                         <div class="d-flex justify-content-start mb-5">
-                            <a href="{{ route('admin.shipping_rate.create') }}" class="btn btn-primary">Add Shipping Rate</a>
+                            <a href="{{ route('admin.annex_rate.create') }}" class="btn btn-primary">Add Annex Rate</a>
                         </div>
                         <div class="table-wrapper table-responsive mt-5">
                             <table id="data-table" class="table table-bordered mt-5">
                                 <thead>
                                     <tr>
                                         <th>#</th>
-                                        <th>Load country</th>
-                                        <th>Unload country</th>
-                                        <th>Shipping area</th>
-                                        <th>Load Postal code</th>
-                                        <th>Unload Postal code</th>
-                                        <th>Max Weight (Ton)</th>
-                                        <th>LDM (Ton)</th>
-                                        <th>Price</th>
-                                        <th>Time</th>
+                                        <th>Country</th>
+                                        <th>Segment</th>
+                                        <th>Week</th>
+                                        <th>Price Per KM</th>
+                                        <th>Margin</th>
                                         <th>Status</th>
                                         <th class="text-center">Actions</th>
                                     </tr>
@@ -100,79 +96,55 @@
                         pagingType: "full_numbers",
                         dom: "<'row justify-content-between table-topbar'<'col-md-2 col-sm-4 px-0'l><'col-md-2 col-sm-4 px-0'f>>tipr",
                         ajax: {
-                            url: "{{ route('admin.shipping_rate.index') }}",
+                            url: "{{ route('admin.annex_rate.index') }}",
                             type: "get",
                         },
 
-                        columns: [
-                            {
+                        columns: [{
                                 data: 'DT_RowIndex',
                                 name: 'DT_RowIndex',
                                 orderable: false,
                                 searchable: false
                             },
+
                             {
-                                data: 'load_country_id',
-                                name: 'load_country_id',
+                                data: 'country_id',
+                                name: 'country_id',
+                                orderable: true,
+                                searchable: true
+                            },
+                            {
+                                data: 'segment',
+                                name: 'segment',
+                                orderable: true,
+                                searchable: true
+                            },
+                            {
+                                data: 'week',
+                                name: 'week',
+                                orderable: true,
+                                searchable: true
+                            },
+                            {
+                                data: 'price_per_km',
+                                name: 'price_per_km',
+                                orderable: true,
+                                searchable: true
+                            },
+                            {
+                                data: 'margin',
+                                name: 'margin',
                                 orderable: true,
                                 searchable: true
                             },
 
-                            {
-                                data: 'unload_country_id',
-                                name: 'unload_country_id',
-                                orderable: true,
-                                searchable: true
-                            },
-                            {
-                                data: 'shipping_area_name',
-                                name: 'shipping_area_name',
-                                orderable: true,
-                                searchable: true
-                            },
-                             {
-                                data: 'load_postal_code',
-                                name: 'load_postal_code',
-                                orderable: true,
-                                searchable: true
-                            },
-                            {
-                                data: 'unload_postal_code',
-                                name: 'unload_postal_code',
-                                orderable: true,
-                                searchable: true
-                            },
-
-                            {
-                                data: 'max_weight_ton',
-                                name: 'max_weight_ton',
-                                orderable: true,
-                                searchable: true
-                            },
-                            {
-                                data: 'ldm',
-                                name: 'ldm',
-                                orderable: true,
-                                searchable: true
-                            },
-                            {
-                                data: 'price_eur',
-                                name: 'price_eur',
-                                orderable: true,
-                                searchable: true
-                            },
-                            {
-                                data: 'estimated_time',
-                                name: 'estimated_time',
-                                orderable: true,
-                                searchable: true
-                            },
                             {
                                 data: 'status',
                                 name: 'status',
                                 orderable: false,
-                                searchable: false
+                                searchable: true
                             },
+
                             {
                                 data: 'action',
                                 name: 'action',
@@ -209,7 +181,7 @@
 
             // Status Change
             function statusChange(id) {
-                let url = '{{ route('admin.shipping_rate.status', ':id') }}';
+                let url = '{{ route('admin.annex_rate.status', ':id') }}';
                 $.ajax({
                     type: "POST",
                     url: url.replace(':id', id),
@@ -252,7 +224,7 @@
 
             // Delete Button
             function deleteItem(id) {
-                let url = '{{ route('admin.shipping_rate.destroy', ':id') }}';
+                let url = '{{ route('admin.annex_rate.destroy', ':id') }}';
                 let csrfToken = '{{ csrf_token() }}';
                 $.ajax({
                     type: "DELETE",

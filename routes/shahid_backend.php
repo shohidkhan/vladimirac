@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Web\Backend\Annex\AnnexRateController;
 use App\Http\Controllers\Web\Backend\ApplyJob\ApplyJobController;
 use App\Http\Controllers\Web\Backend\Award\AwardController;
 use App\Http\Controllers\Web\Backend\Blog\BlogController;
@@ -10,7 +11,9 @@ use App\Http\Controllers\Web\Backend\CMS\About\AboutController;
 use App\Http\Controllers\Web\Backend\CMS\SAVA\SAVAController;
 use App\Http\Controllers\Web\Backend\Compliance\ComplianceController;
 use App\Http\Controllers\Web\Backend\Contact\ContactController;
+use App\Http\Controllers\Web\Backend\Deviation\DeviationController;
 use App\Http\Controllers\Web\Backend\Job\JobController;
+use App\Http\Controllers\Web\Backend\LoadingZone\LoadingZoneController;
 use App\Http\Controllers\Web\Backend\OurHistory\OurHistoryController;
 use App\Http\Controllers\Web\Backend\Sector\SectorController;
 use App\Http\Controllers\Web\Backend\ShippingRateController;
@@ -109,8 +112,13 @@ Route::resource('/transport-notice',TransportNoticeController::class)->names('ad
 Route::post('/transport-notice/status/{id}', [TransportNoticeController::class, 'status'])->name('admin.transport_notice.status');
 
 
+Route::resource('/annex-rate',AnnexRateController::class)->names('admin.annex_rate');
 
-//shipments rates routes
+Route::post('/annex-rate/status/{id}', [AnnexRateController::class, 'status'])->name('admin.annex_rate.status');
 
-Route::resource('/shipping_rate',ShippingRateController::class)->names('admin.shipping_rate');
-Route::post('/shipping_rate/status/{id}', [ShippingRateController::class, 'status'])->name('admin.shipping_rate.status');
+//loading Zone routes
+Route::resource('/loading-zone',LoadingZoneController::class)->names('admin.loading_zone');
+Route::post('/loading-zone/status/{id}', [LoadingZoneController::class, 'status'])->name('admin.loading_zone.status');
+
+Route::get('/deviation',[DeviationController::class,'index'])->name('admin.deviation.index');
+Route::post('/deviation',[DeviationController::class,'update'])->name('admin.deviation.update');

@@ -39,6 +39,7 @@ class DatabaseSeeder extends Seeder
         $this->call(ComplianceSeeder::class);
         $this->call(CMRSeeder::class);
         $this->call(TransportNoticeSeeder::class);
-        $this->call(ShippingRateSeeder::class);
+        $this->call(AnnexRateSeeder::class);
+        $this->call(LoadingZoneSeeder::class);
     }
 }

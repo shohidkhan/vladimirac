@@ -325,6 +325,13 @@ class CountrySeeder extends Seeder
                 'full_name' => 'Holy See (Vatican City State)',
                 'iso3' => 'VAT',
             ],
+            [
+                'id' => 46,
+                'code' => 'GB',
+                'name' => 'GREAT BRITAIN',
+                'full_name' => 'GREAT BRITAIN',
+                'iso3' => 'VAT',
+            ],
         ]);
     }
 }
