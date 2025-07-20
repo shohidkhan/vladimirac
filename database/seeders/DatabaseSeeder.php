@@ -41,5 +41,8 @@ class DatabaseSeeder extends Seeder
         $this->call(TransportNoticeSeeder::class);
         $this->call(AnnexRateSeeder::class);
         $this->call(LoadingZoneSeeder::class);
+        $this->call(LoadingAreaSeeder::class);
+        $this->call(LDMSeeder::class);
+        $this->call(PickupCostSeeder::class);
     }
 }

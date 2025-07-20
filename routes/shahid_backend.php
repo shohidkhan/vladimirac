@@ -13,8 +13,11 @@ use App\Http\Controllers\Web\Backend\Compliance\ComplianceController;
 use App\Http\Controllers\Web\Backend\Contact\ContactController;
 use App\Http\Controllers\Web\Backend\Deviation\DeviationController;
 use App\Http\Controllers\Web\Backend\Job\JobController;
+use App\Http\Controllers\Web\Backend\LDM\LDMController;
+use App\Http\Controllers\Web\Backend\LoadingArea\LoadingAreaController;
 use App\Http\Controllers\Web\Backend\LoadingZone\LoadingZoneController;
 use App\Http\Controllers\Web\Backend\OurHistory\OurHistoryController;
+use App\Http\Controllers\Web\Backend\PickupCost\PickupCostController;
 use App\Http\Controllers\Web\Backend\Sector\SectorController;
 use App\Http\Controllers\Web\Backend\ShippingRateController;
 use App\Http\Controllers\Web\Backend\Team\TeamController;
@@ -119,6 +122,18 @@ Route::post('/annex-rate/status/{id}', [AnnexRateController::class, 'status'])->
 //loading Zone routes
 Route::resource('/loading-zone',LoadingZoneController::class)->names('admin.loading_zone');
 Route::post('/loading-zone/status/{id}', [LoadingZoneController::class, 'status'])->name('admin.loading_zone.status');
+
+//loading area routes
+Route::resource('/loading-area',LoadingAreaController::class)->names('admin.loading_area');
+Route::post('/loading-area/status/{id}', [LoadingAreaController::class, 'status'])->name('admin.loading_area.status');
+
+
+//ldm routes
+Route::resource('/ldm',LDMController::class)->names('admin.ldm');
+Route::post('/ldm/status/{id}', [LDMController::class, 'status'])->name('admin.ldm.status');
+//ldm routes
+Route::resource('/pickup-cost',PickupCostController::class)->names('admin.pickup_cost');
+Route::post('/pickup-cost/status/{id}', [PickupCostController::class, 'status'])->name('admin.pickup_cost.status');
 
 Route::get('/deviation',[DeviationController::class,'index'])->name('admin.deviation.index');
 Route::post('/deviation',[DeviationController::class,'update'])->name('admin.deviation.update');

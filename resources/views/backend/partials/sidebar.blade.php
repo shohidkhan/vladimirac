@@ -139,13 +139,40 @@
                         <span class="menu-title">Deviation</span>
                     </a> --}}
                 {{-- </div> --}}
-                  <div class="menu-item">
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.ldm.*') ? 'active' : '' }}"
+                        href="{{ route('admin.ldm.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-scale-unbalanced-flip" style="font-size:20px;"></i>
+                        </span>
+                        <span class="menu-title">LDM</span>
+                    </a>
+                </div>
+                <div class="menu-item">
                     <a class="menu-link {{ request()->routeIs('admin.loading_zone.*') ? 'active' : '' }}"
                         href="{{ route('admin.loading_zone.index') }}">
                         <span class="menu-icon">
                             <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
                         </span>
                         <span class="menu-title">Loading Zones</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.loading_area.*') ? 'active' : '' }}"
+                        href="{{ route('admin.loading_area.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Loading Area</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.pickup_cost.*') ? 'active' : '' }}"
+                        href="{{ route('admin.pickup_cost.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Pickup Cost</span>
                     </a>
                 </div>
                 <div class="menu-item">
