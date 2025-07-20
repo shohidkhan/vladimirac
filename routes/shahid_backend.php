@@ -24,6 +24,7 @@ use App\Http\Controllers\Web\Backend\Team\TeamController;
 use App\Http\Controllers\Web\Backend\TransportNotice\TransportNoticeController;
 use App\Http\Controllers\Web\Backend\TransportRegulation\TransportRegulationController;
 use App\Http\Controllers\Web\Backend\TransportRestriction\TransportRestrictionController;
+use App\Http\Controllers\Web\Backend\UnloadingZone\UnloadingZoneController;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix('/cms')->name('admin.cms.')->group(function(){
@@ -122,6 +123,13 @@ Route::post('/annex-rate/status/{id}', [AnnexRateController::class, 'status'])->
 //loading Zone routes
 Route::resource('/loading-zone',LoadingZoneController::class)->names('admin.loading_zone');
 Route::post('/loading-zone/status/{id}', [LoadingZoneController::class, 'status'])->name('admin.loading_zone.status');
+//loading Zone routes
+Route::resource('/unloading-zone',UnloadingZoneController::class)->names('admin.unloading_zone');
+Route::post('/unloading-zone/status/{id}', [UnloadingZoneController::class, 'status'])->name('admin.unloading_zone.status');
+
+//loading area routes
+Route::resource('/loading-area',LoadingAreaController::class)->names('admin.loading_area');
+Route::post('/loading-area/status/{id}', [LoadingAreaController::class, 'status'])->name('admin.loading_area.status');
 
 //loading area routes
 Route::resource('/loading-area',LoadingAreaController::class)->names('admin.loading_area');
@@ -137,3 +145,6 @@ Route::post('/pickup-cost/status/{id}', [PickupCostController::class, 'status'])
 
 Route::get('/deviation',[DeviationController::class,'index'])->name('admin.deviation.index');
 Route::post('/deviation',[DeviationController::class,'update'])->name('admin.deviation.update');
+
+
+

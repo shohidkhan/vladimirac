@@ -158,6 +158,15 @@
                     </a>
                 </div>
                 <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.unloading_zone.*') ? 'active' : '' }}"
+                        href="{{ route('admin.unloading_zone.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Unloading Zones</span>
+                    </a>
+                </div>
+                <div class="menu-item">
                     <a class="menu-link {{ request()->routeIs('admin.loading_area.*') ? 'active' : '' }}"
                         href="{{ route('admin.loading_area.index') }}">
                         <span class="menu-icon">
