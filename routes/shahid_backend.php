@@ -25,6 +25,7 @@ use App\Http\Controllers\Web\Backend\TransportNotice\TransportNoticeController;
 use App\Http\Controllers\Web\Backend\TransportRegulation\TransportRegulationController;
 use App\Http\Controllers\Web\Backend\TransportRestriction\TransportRestrictionController;
 use App\Http\Controllers\Web\Backend\UnloadingZone\UnloadingZoneController;
+use App\Http\Controllers\Web\Backend\UnloadingArea\UnloadingAreaController;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix('/cms')->name('admin.cms.')->group(function(){
@@ -132,8 +133,8 @@ Route::resource('/loading-area',LoadingAreaController::class)->names('admin.load
 Route::post('/loading-area/status/{id}', [LoadingAreaController::class, 'status'])->name('admin.loading_area.status');
 
 //loading area routes
-Route::resource('/loading-area',LoadingAreaController::class)->names('admin.loading_area');
-Route::post('/loading-area/status/{id}', [LoadingAreaController::class, 'status'])->name('admin.loading_area.status');
+Route::resource('/unloading-area',UnloadingAreaController::class)->names('admin.unloading_area');
+Route::post('/unloading-area/status/{id}', [UnloadingAreaController::class, 'status'])->name('admin.unloading_area.status');
 
 
 //ldm routes

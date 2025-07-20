@@ -346,6 +346,11 @@ class UnloadingZoneSeeder extends Seeder
                 'name' => 'AT Zone 3',
                 'created_at' => now(),
             ],
+            [
+                'country_id' => 3,
+                'name' => 'AT Zone 4',
+                'created_at' => now(),
+            ],
         ]);
     }
 }
