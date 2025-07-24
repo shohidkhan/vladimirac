@@ -194,6 +194,24 @@
                     </a>
                 </div>
                 <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.ro_pickup_cost.*') ? 'active' : '' }}"
+                        href="{{ route('admin.ro_pickup_cost.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Romania Pickup Cost</span>
+                    </a>
+                </div>
+                <div class="menu-item">
+                    <a class="menu-link {{ request()->routeIs('admin.unloading_price.*') ? 'active' : '' }}"
+                        href="{{ route('admin.unloading_price.index') }}">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
+                        </span>
+                        <span class="menu-title">Unloading Price</span>
+                    </a>
+                </div>
+                <div class="menu-item">
                     <a class="menu-link {{ request()->routeIs('admin.job.*') ? 'active' : '' }}"
                         href="{{ route('admin.job.index') }}">
                         <span class="menu-icon">

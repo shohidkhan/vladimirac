@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\UnloadingPriceControllerController;
 use App\Http\Controllers\Web\Backend\Annex\AnnexRateController;
 use App\Http\Controllers\Web\Backend\ApplyJob\ApplyJobController;
 use App\Http\Controllers\Web\Backend\Award\AwardController;
@@ -18,6 +19,7 @@ use App\Http\Controllers\Web\Backend\LoadingArea\LoadingAreaController;
 use App\Http\Controllers\Web\Backend\LoadingZone\LoadingZoneController;
 use App\Http\Controllers\Web\Backend\OurHistory\OurHistoryController;
 use App\Http\Controllers\Web\Backend\PickupCost\PickupCostController;
+use App\Http\Controllers\Web\Backend\RomaniaPickUpCost\RomaniaPickUpCostController;
 use App\Http\Controllers\Web\Backend\Sector\SectorController;
 use App\Http\Controllers\Web\Backend\ShippingRateController;
 use App\Http\Controllers\Web\Backend\Team\TeamController;
@@ -144,8 +146,15 @@ Route::post('/ldm/status/{id}', [LDMController::class, 'status'])->name('admin.l
 Route::resource('/pickup-cost',PickupCostController::class)->names('admin.pickup_cost');
 Route::post('/pickup-cost/status/{id}', [PickupCostController::class, 'status'])->name('admin.pickup_cost.status');
 
+//ldm routes
+Route::resource('/ro-pickup-cost',RomaniaPickUpCostController::class)->names('admin.ro_pickup_cost');
+Route::post('/ro-pickup-cost/status/{id}', [RomaniaPickUpCostController::class, 'status'])->name('admin.ro_pickup_cost.status');
+
 Route::get('/deviation',[DeviationController::class,'index'])->name('admin.deviation.index');
 Route::post('/deviation',[DeviationController::class,'update'])->name('admin.deviation.update');
 
 
 
+// unloading price controller routes
+Route::resource('/unloading-price', UnloadingPriceControllerController::class)->names('admin.unloading_price');
+Route::post('/unloading-price/status/{id}', [UnloadingPriceControllerController::class, 'status'])->name('admin.unloading_price.status');

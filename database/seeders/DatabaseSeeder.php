@@ -46,5 +46,7 @@ class DatabaseSeeder extends Seeder
         $this->call(PickupCostSeeder::class);
         $this->call(UnloadingZoneSeeder::class);
         $this->call(UnloadingAreaSeeder::class);
+        $this->call(RomaniaPickupCostSeeder::class);
+        $this->call(UnloadingPriceSeeder::class);
     }
 }
