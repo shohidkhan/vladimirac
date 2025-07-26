@@ -29,13 +29,30 @@ class TransportCostService
                 $query->where('country_id', $request->loading_country_id);
             })->where('postal_code', 'LIKE', $request->loading_postal_code . '%')->first();
 
+            if(!$loadingArea) {
+                return $this->error([], 'Loading area not found for the given postal code and country', 404);
+            }
+
             $loadingPickCosts = PickupCost::with('ldm')->where('loading_zone_id', $loadingArea->loading_zone_id)->get();
+
+            if ($loadingPickCosts->isEmpty()) {
+                return $this->error([], 'No pickup costs found for the loading area', 404);
+            }
 
             $unloadingArea = UnloadingArea::with('unloadingZone')->whereHas('unloadingZone', function ($query) use ($request) {
                 $query->where('country_id', $request->unloading_country_id);
             })->where('postal_code', 'LIKE', $request->unloading_postal_code . '%')->first();
 
+
+            if(!$unloadingArea) {
+                return $this->error([], 'Unloading area not found for the given postal code and country', 404);
+            }
+
             $deliverCosts = UnloadingPrice::with('ldm')->where('unloading_zone_id', $unloadingArea->unloading_zone_id)->get();
+
+            if($deliverCosts->isEmpty()) {
+                return $this->error([], 'No unloading costs found for the unloading area', 404);
+            }
 
             $unLoadCountry = Country::find($request->unloading_country_id);
 
