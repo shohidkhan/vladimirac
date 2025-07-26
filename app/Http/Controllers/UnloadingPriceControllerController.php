@@ -72,13 +72,13 @@ class UnloadingPriceControllerController extends Controller
      */
     public function store(Request $request){
         $request->validate([
-            'ununloading_zone_id' => 'required|exists:unloading_zones,id',
+            'unloading_zone_id' => 'required|exists:unloading_zones,id',
             'cost' => 'required|numeric',
             'ldm_id' => 'required|exists:l_d_m_s,id',
         ]);
 
         UnloadingPrice::create([
-            'ununloading_zone_id' => $request->input('ununloading_zone_id'),
+            'unloading_zone_id' => $request->input('unloading_zone_id'),
             'cost' => $request->input('cost'),
             'ldm_id' => $request->input('ldm_id'),
         ]);
@@ -137,7 +137,7 @@ class UnloadingPriceControllerController extends Controller
         $annex->delete();
         return response()->json([
             'success' => true,
-            'message' => 'Recogida deleted successfully.',
+            'message' => 'Unloading price deleted successfully.',
         ]);
     }
 

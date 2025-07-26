@@ -33,7 +33,7 @@
             <div class="row">
                 <div class="col-md-12">
                     <div class="card card-body">
-                        <h1 class="mb-4">Add a pickup cost</h1>
+                        <h1 class="mb-4">Add unloading cost</h1>
                         <form action="{{ route('admin.unloading_price.store') }}" method="POST" enctype="multipart/form-data">
                             @csrf
 
