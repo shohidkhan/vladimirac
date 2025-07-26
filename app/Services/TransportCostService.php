@@ -64,9 +64,9 @@ class TransportCostService
                 ->where('shipping_date', $request->shipping_date)
                 ->exists();
 
-            if ($existsPrice) {
-                return $this->error([], 'Shipping price already exists for this route and date', 422);
-            }
+            // if ($existsPrice) {
+            //     return $this->error([], 'Shipping price already exists for this route and date', 422);
+            // }
 
             if ($unLoadCountry->code === 'RO') {
                 $romaniaTransportCosts = RomaniaPickupCost::with('ldm')->get();
