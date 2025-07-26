@@ -101,7 +101,7 @@ class TransportCostService
                 'ldm' => $request->ldm,
                 'cargo_type' => $request->cargo_type,
                 'shipping_date' => $request->shipping_date,
-                'total_price' => $totalCost,
+                'total_price' => round($totalCost, 2),
                 'adr_fee' => $adr_fee ?? 0,
             ]);
 
