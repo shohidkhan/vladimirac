@@ -67,12 +67,14 @@ class UnloadingZoneController extends Controller
     public function store(Request $request){
         $request->validate([
             'country_id' => 'required|exists:countries,id',
+            'time' => 'required|string',
             'name' => 'required|string|unique:unloading_zones,name,id',
         ]);
 
 
         UnloadingZone::create([
             'country_id' => $request->input('country_id'),
+            'time' => $request->input('time'),
             'name' => $request->input('name'),
         ]);
 
@@ -103,6 +105,7 @@ class UnloadingZoneController extends Controller
     public function update(Request $request, string $id){
          $request->validate([
             'country_id' => 'required|exists:countries,id',
+            'time' => 'required|string',
             'name' => 'required|string|unique:unloading_zones,name,'.$id,
         ]);
 
@@ -112,6 +115,7 @@ class UnloadingZoneController extends Controller
 
 
         $UnloadingZone->country_id = $request->input('country_id');
+        $UnloadingZone->time = $request->input('time');
         $UnloadingZone->name = $request->input('name');
         $UnloadingZone->save();
 

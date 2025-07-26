@@ -67,12 +67,14 @@ class LoadingZoneController extends Controller
     public function store(Request $request){
         $request->validate([
             'country_id' => 'required|exists:countries,id',
+            'time' => 'required|string',
             'name' => 'required|string',
         ]);
 
 
         LoadingZone::create([
             'country_id' => $request->input('country_id'),
+            'time' => $request->input('time'),
             'name' => $request->input('name'),
         ]);
 
@@ -103,6 +105,7 @@ class LoadingZoneController extends Controller
     public function update(Request $request, string $id){
          $request->validate([
             'country_id' => 'required|exists:countries,id',
+            'time' => 'required|string',
             'name' => 'required|string',
         ]);
 
@@ -112,6 +115,7 @@ class LoadingZoneController extends Controller
 
 
         $LoadingZone->country_id = $request->input('country_id');
+        $LoadingZone->time = $request->input('time');
         $LoadingZone->name = $request->input('name');
         $LoadingZone->save();
 

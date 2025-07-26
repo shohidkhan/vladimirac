@@ -65,6 +65,6 @@ class CalculateShippingPriceController extends Controller
 
 
 
-        return $this->success($totalCost['total_cost'], 'Shipping price calculated successfully',200);
+        return $this->success($totalCost, 'Shipping price calculated successfully',200);
     }
 }

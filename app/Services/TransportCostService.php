@@ -88,8 +88,11 @@ class TransportCostService
                 'adr_fee' => $adr_fee ?? 0,
             ]);
 
+            $unloadingZone = $unloadingArea->unloadingZone;
+
         return [
             'total_cost' => round($totalCost, 2),
+            'estimated_time' => $unloadingZone->time,
         ];
         }catch(Exception $e){
             return $this->error([],  $e->getMessage(), 500);

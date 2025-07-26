@@ -39,7 +39,7 @@
 
 
                             <div class="row">
-                                 <div class="col-lg-6 mt-4">
+                                 <div class="col-lg-4 mt-4">
                                     <label for="">Country</label>
                                     <select name="country_id" id="country_id" class="form-control @error('country_id') is-invalid @enderror">
                                         <option value="">Select Country</option>
@@ -55,11 +55,21 @@
                                 </div>
 
 
-                                <div class="col-lg-6 mt-4">
+                                <div class="col-lg-4 mt-4">
                                     <label for="name" class="form-label">Zone name</label>
                                     <input name="name" id="name" class="form-control @error('name') is-invalid @enderror"
                                         placeholder="Enter name" value="{{ old('name') }}">
                                     @error('name')
+                                        <span class="invalid-feedback" role="alert">
+                                            <strong>{{ $message }}</strong>
+                                        </span>
+                                    @enderror
+                                </div>
+                                <div class="col-lg-4 mt-4">
+                                    <label for="time" class="form-label">Time</label>
+                                    <input name="time" id="time" class="form-control @error('time') is-invalid @enderror"
+                                        placeholder="Enter time" value="{{ old('time') }}">
+                                    @error('time')
                                         <span class="invalid-feedback" role="alert">
                                             <strong>{{ $message }}</strong>
                                         </span>

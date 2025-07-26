@@ -17,6 +17,7 @@ return new class extends Migration
             $table->foreign('country_id')->references('id')->on('countries')
                     ->cascadeOnUpdate()->restrictOnDelete();
             $table->string('name');
+            $table->string('time');
             $table->enum('status', ['active','inactive'])->default('active');
             $table->timestamps();
         });

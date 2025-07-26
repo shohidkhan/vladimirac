@@ -43,6 +43,7 @@
                                         <th>#</th>
                                         <th>Country</th>
                                         <th>Zone Name</th>
+                                        <th>Time</th>
                                         <th>Status</th>
                                         <th class="text-center">Actions</th>
                                     </tr>
@@ -114,6 +115,12 @@
                             {
                                 data: 'name',
                                 name: 'name',
+                                orderable: true,
+                                searchable: true
+                            },
+                            {
+                                data: 'time',
+                                name: 'time',
                                 orderable: true,
                                 searchable: true
                             },
