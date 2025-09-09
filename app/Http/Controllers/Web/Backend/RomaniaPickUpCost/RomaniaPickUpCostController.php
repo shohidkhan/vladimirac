@@ -22,7 +22,7 @@ class RomaniaPickUpCostController extends Controller
                 ->addIndexColumn()
 
                 ->addColumn('ldm_id',function($data){
-                    $ldm=$data->ldm->ldm;
+                    $ldm=$data->ldm['ldm'];
                     return $ldm;
                 })
 
