@@ -16,13 +16,13 @@ class RomaniaPickUpCostController extends Controller
     public function index(Request $request)
     {
          if ($request->ajax()) {
-            $data = RomaniaPickupCost::with('ldm')->get();
+            $data = RomaniaPickupCost::with('ldmValue')->get();
 
             return DataTables::of($data)
                 ->addIndexColumn()
 
                 ->addColumn('ldm_id',function($data){
-                    $ldm=$data->ldm['ldm'];
+                    $ldm = $data->ldmValue['ldm'];
                     return $ldm;
                 })
 
