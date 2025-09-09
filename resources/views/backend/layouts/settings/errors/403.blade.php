@@ -24,7 +24,7 @@
 
     <div class="error-container">
         <div class="error-box">
-            <img class="mx-auto mb-20" src="{{ asset('backend/images/403.svg') }}" alt="error img">
+            <img class="mx-auto mb-20" src="{{ asset('backend/image/403.svg') }}" alt="error img">
             <h1 class="fw-700 mb-15">You don't have the right roles.</h1>
 
             <div class="d-flex align-items-center justify-content-center gap-3">

@@ -24,7 +24,7 @@
 
     <div class="error-container">
         <div class="error-box">
-            <img class="mx-auto mb-20" src="{{ asset('backend/images/error.svg') }}" alt="error img">
+            <img class="mx-auto mb-20" src="{{ asset('backend/image/error.svg') }}" alt="error img">
             <h1 class="fw-700 mb-15">Page Not Found</h1>
             <p class="text-sm mb-25">
                 The page you are looking for was moved removed.

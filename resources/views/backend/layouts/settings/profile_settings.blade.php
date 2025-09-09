@@ -44,7 +44,7 @@
 
                             <div class="profile-image">
                                 <img id="profile-picture"
-                                    src="{{ asset(Auth::user()->avatar ?? 'backend/images/profile.jpeg') }}"
+                                    src="{{ asset(Auth::user()->avatar ?? 'backend/image/profile.jpeg') }}"
                                     alt="Profile Picture">
 
 

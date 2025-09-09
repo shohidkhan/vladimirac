@@ -24,7 +24,7 @@
 
     <div class="error-container">
         <div class="error-box">
-            <img class="mx-auto mb-20" src="{{ asset('backend/images/500.svg') }}" alt="error img">
+            <img class="mx-auto mb-20" src="{{ asset('backend/image/500.svg') }}" alt="error img">
             <h1 class="fw-700 mb-15">The server encountered an unexpected condition that prevented it from fulfilling
                 the request.</h1>
 
