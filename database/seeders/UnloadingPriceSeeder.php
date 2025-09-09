@@ -1960,6 +1960,627 @@ class UnloadingPriceSeeder extends Seeder
             ['ldm_id' => 40, 'unloading_zone_id' => 45, 'cost' => 1894.00],
             ['ldm_id' => 40, 'unloading_zone_id' => 46, 'cost' => 1982.00],
             ['ldm_id' => 40, 'unloading_zone_id' => 47, 'cost' => 2063.00],
+
+
+
+ ['ldm_id' => 1, 'unloading_zone_id' => 48, 'cost' => 250.00],
+    ['ldm_id' => 1, 'unloading_zone_id' => 49, 'cost' => 290.46],
+    ['ldm_id' => 1, 'unloading_zone_id' => 50, 'cost' => 311.20],
+    ['ldm_id' => 1, 'unloading_zone_id' => 51, 'cost' => 359.66],
+
+    ['ldm_id' => 2, 'unloading_zone_id' => 48, 'cost' => 263.94],
+    ['ldm_id' => 2, 'unloading_zone_id' => 49, 'cost' => 306.65],
+    ['ldm_id' => 2, 'unloading_zone_id' => 50, 'cost' => 328.55],
+    ['ldm_id' => 2, 'unloading_zone_id' => 51, 'cost' => 379.71],
+
+    ['ldm_id' => 3, 'unloading_zone_id' => 48, 'cost' => 305.76],
+    ['ldm_id' => 3, 'unloading_zone_id' => 49, 'cost' => 355.24],
+    ['ldm_id' => 3, 'unloading_zone_id' => 50, 'cost' => 380.60],
+    ['ldm_id' => 3, 'unloading_zone_id' => 51, 'cost' => 439.87],
+
+    ['ldm_id' => 4, 'unloading_zone_id' => 48, 'cost' => 333.63],
+    ['ldm_id' => 4, 'unloading_zone_id' => 49, 'cost' => 387.63],
+    ['ldm_id' => 4, 'unloading_zone_id' => 50, 'cost' => 415.30],
+    ['ldm_id' => 4, 'unloading_zone_id' => 51, 'cost' => 479.97],
+
+    ['ldm_id' => 5, 'unloading_zone_id' => 48, 'cost' => 361.51],
+    ['ldm_id' => 5, 'unloading_zone_id' => 49, 'cost' => 420.02],
+    ['ldm_id' => 5, 'unloading_zone_id' => 50, 'cost' => 450.01],
+    ['ldm_id' => 5, 'unloading_zone_id' => 51, 'cost' => 520.08],
+
+    ['ldm_id' => 6, 'unloading_zone_id' => 48, 'cost' => 403.33],
+    ['ldm_id' => 6, 'unloading_zone_id' => 49, 'cost' => 468.60],
+    ['ldm_id' => 6, 'unloading_zone_id' => 50, 'cost' => 502.06],
+    ['ldm_id' => 6, 'unloading_zone_id' => 51, 'cost' => 580.24],
+
+    ['ldm_id' => 7, 'unloading_zone_id' => 48, 'cost' => 445.15],
+    ['ldm_id' => 7, 'unloading_zone_id' => 49, 'cost' => 517.18],
+    ['ldm_id' => 7, 'unloading_zone_id' => 50, 'cost' => 554.11],
+    ['ldm_id' => 7, 'unloading_zone_id' => 51, 'cost' => 640.40],
+
+    ['ldm_id' => 8, 'unloading_zone_id' => 48, 'cost' => 473.03],
+    ['ldm_id' => 8, 'unloading_zone_id' => 49, 'cost' => 549.57],
+    ['ldm_id' => 8, 'unloading_zone_id' => 50, 'cost' => 588.81],
+    ['ldm_id' => 8, 'unloading_zone_id' => 51, 'cost' => 680.51],
+
+    ['ldm_id' => 9, 'unloading_zone_id' => 48, 'cost' => 528.78],
+    ['ldm_id' => 9, 'unloading_zone_id' => 49, 'cost' => 614.35],
+    ['ldm_id' => 9, 'unloading_zone_id' => 50, 'cost' => 658.22],
+    ['ldm_id' => 9, 'unloading_zone_id' => 51, 'cost' => 760.72],
+
+    ['ldm_id' => 10, 'unloading_zone_id' => 48, 'cost' => 542.72],
+    ['ldm_id' => 10, 'unloading_zone_id' => 49, 'cost' => 630.55],
+    ['ldm_id' => 10, 'unloading_zone_id' => 50, 'cost' => 675.57],
+    ['ldm_id' => 10, 'unloading_zone_id' => 51, 'cost' => 780.77],
+            ['ldm_id' => 11, 'unloading_zone_id' => 48, 'cost' => 403.33],
+    ['ldm_id' => 11, 'unloading_zone_id' => 49, 'cost' => 468.60],
+    ['ldm_id' => 11, 'unloading_zone_id' => 50, 'cost' => 502.06],
+    ['ldm_id' => 11, 'unloading_zone_id' => 51, 'cost' => 580.24],
+
+    ['ldm_id' => 12, 'unloading_zone_id' => 48, 'cost' => 445.15],
+    ['ldm_id' => 12, 'unloading_zone_id' => 49, 'cost' => 517.18],
+    ['ldm_id' => 12, 'unloading_zone_id' => 50, 'cost' => 554.11],
+    ['ldm_id' => 12, 'unloading_zone_id' => 51, 'cost' => 640.40],
+
+    ['ldm_id' => 13, 'unloading_zone_id' => 48, 'cost' => 473.03],
+    ['ldm_id' => 13, 'unloading_zone_id' => 49, 'cost' => 549.57],
+    ['ldm_id' => 13, 'unloading_zone_id' => 50, 'cost' => 588.81],
+    ['ldm_id' => 13, 'unloading_zone_id' => 51, 'cost' => 680.51],
+
+    ['ldm_id' => 14, 'unloading_zone_id' => 48, 'cost' => 528.78],
+    ['ldm_id' => 14, 'unloading_zone_id' => 49, 'cost' => 614.35],
+    ['ldm_id' => 14, 'unloading_zone_id' => 50, 'cost' => 658.22],
+    ['ldm_id' => 14, 'unloading_zone_id' => 51, 'cost' => 760.72],
+
+    ['ldm_id' => 15, 'unloading_zone_id' => 48, 'cost' => 542.72],
+    ['ldm_id' => 15, 'unloading_zone_id' => 49, 'cost' => 630.55],
+    ['ldm_id' => 15, 'unloading_zone_id' => 50, 'cost' => 675.57],
+    ['ldm_id' => 15, 'unloading_zone_id' => 51, 'cost' => 780.77],
+
+    ['ldm_id' => 16, 'unloading_zone_id' => 48, 'cost' => 584.54],
+    ['ldm_id' => 16, 'unloading_zone_id' => 49, 'cost' => 679.13],
+    ['ldm_id' => 16, 'unloading_zone_id' => 50, 'cost' => 727.62],
+    ['ldm_id' => 16, 'unloading_zone_id' => 51, 'cost' => 840.93],
+
+    ['ldm_id' => 17, 'unloading_zone_id' => 48, 'cost' => 612.42],
+    ['ldm_id' => 17, 'unloading_zone_id' => 49, 'cost' => 711.52],
+    ['ldm_id' => 17, 'unloading_zone_id' => 50, 'cost' => 762.33],
+    ['ldm_id' => 17, 'unloading_zone_id' => 51, 'cost' => 881.04],
+
+    ['ldm_id' => 18, 'unloading_zone_id' => 48, 'cost' => 640.29],
+    ['ldm_id' => 18, 'unloading_zone_id' => 49, 'cost' => 743.91],
+    ['ldm_id' => 18, 'unloading_zone_id' => 50, 'cost' => 797.03],
+    ['ldm_id' => 18, 'unloading_zone_id' => 51, 'cost' => 921.14],
+
+    ['ldm_id' => 19, 'unloading_zone_id' => 48, 'cost' => 682.11],
+    ['ldm_id' => 19, 'unloading_zone_id' => 49, 'cost' => 792.50],
+    ['ldm_id' => 19, 'unloading_zone_id' => 50, 'cost' => 849.08],
+    ['ldm_id' => 19, 'unloading_zone_id' => 51, 'cost' => 981.30],
+
+    ['ldm_id' => 20, 'unloading_zone_id' => 48, 'cost' => 696.05],
+    ['ldm_id' => 20, 'unloading_zone_id' => 49, 'cost' => 808.69],
+    ['ldm_id' => 20, 'unloading_zone_id' => 50, 'cost' => 866.43],
+    ['ldm_id' => 20, 'unloading_zone_id' => 51, 'cost' => 1001.36],
+
+    ['ldm_id' => 21, 'unloading_zone_id' => 48, 'cost' => 751.81],
+    ['ldm_id' => 21, 'unloading_zone_id' => 49, 'cost' => 873.47],
+    ['ldm_id' => 21, 'unloading_zone_id' => 50, 'cost' => 935.84],
+    ['ldm_id' => 21, 'unloading_zone_id' => 51, 'cost' => 1081.57],
+
+    ['ldm_id' => 22, 'unloading_zone_id' => 48, 'cost' => 807.56],
+    ['ldm_id' => 22, 'unloading_zone_id' => 49, 'cost' => 938.25],
+    ['ldm_id' => 22, 'unloading_zone_id' => 50, 'cost' => 1005.24],
+    ['ldm_id' => 22, 'unloading_zone_id' => 51, 'cost' => 1161.78],
+
+    ['ldm_id' => 23, 'unloading_zone_id' => 48, 'cost' => 821.50],
+    ['ldm_id' => 23, 'unloading_zone_id' => 49, 'cost' => 954.45],
+    ['ldm_id' => 23, 'unloading_zone_id' => 50, 'cost' => 1022.59],
+    ['ldm_id' => 23, 'unloading_zone_id' => 51, 'cost' => 1181.83],
+
+    ['ldm_id' => 24, 'unloading_zone_id' => 48, 'cost' => 863.32],
+    ['ldm_id' => 24, 'unloading_zone_id' => 49, 'cost' => 1003.03],
+    ['ldm_id' => 24, 'unloading_zone_id' => 50, 'cost' => 1074.65],
+    ['ldm_id' => 24, 'unloading_zone_id' => 51, 'cost' => 1241.99],
+
+    ['ldm_id' => 25, 'unloading_zone_id' => 48, 'cost' => 891.20],
+    ['ldm_id' => 25, 'unloading_zone_id' => 49, 'cost' => 1035.42],
+    ['ldm_id' => 25, 'unloading_zone_id' => 50, 'cost' => 1109.35],
+    ['ldm_id' => 25, 'unloading_zone_id' => 51, 'cost' => 1282.10],
+
+    ['ldm_id' => 26, 'unloading_zone_id' => 48, 'cost' => 919.08],
+    ['ldm_id' => 26, 'unloading_zone_id' => 49, 'cost' => 1067.81],
+    ['ldm_id' => 26, 'unloading_zone_id' => 50, 'cost' => 1144.05],
+    ['ldm_id' => 26, 'unloading_zone_id' => 51, 'cost' => 1322.20],
+
+    ['ldm_id' => 27, 'unloading_zone_id' => 48, 'cost' => 960.89],
+    ['ldm_id' => 27, 'unloading_zone_id' => 49, 'cost' => 1116.39],
+    ['ldm_id' => 27, 'unloading_zone_id' => 50, 'cost' => 1196.11],
+    ['ldm_id' => 27, 'unloading_zone_id' => 51, 'cost' => 1382.36],
+
+    ['ldm_id' => 28, 'unloading_zone_id' => 48, 'cost' => 974.83],
+    ['ldm_id' => 28, 'unloading_zone_id' => 49, 'cost' => 1132.59],
+    ['ldm_id' => 28, 'unloading_zone_id' => 50, 'cost' => 1213.46],
+    ['ldm_id' => 28, 'unloading_zone_id' => 51, 'cost' => 1402.42],
+
+    ['ldm_id' => 29, 'unloading_zone_id' => 48, 'cost' => 1030.59],
+    ['ldm_id' => 29, 'unloading_zone_id' => 49, 'cost' => 1197.37],
+    ['ldm_id' => 29, 'unloading_zone_id' => 50, 'cost' => 1282.86],
+    ['ldm_id' => 29, 'unloading_zone_id' => 51, 'cost' => 1482.63],
+
+    ['ldm_id' => 30, 'unloading_zone_id' => 48, 'cost' => 1086.35],
+    ['ldm_id' => 30, 'unloading_zone_id' => 49, 'cost' => 1262.15],
+    ['ldm_id' => 30, 'unloading_zone_id' => 50, 'cost' => 1352.27],
+    ['ldm_id' => 30, 'unloading_zone_id' => 51, 'cost' => 1562.84],
+
+    ['ldm_id' => 31, 'unloading_zone_id' => 48, 'cost' => 1100.29],
+    ['ldm_id' => 31, 'unloading_zone_id' => 49, 'cost' => 1278.34],
+    ['ldm_id' => 31, 'unloading_zone_id' => 50, 'cost' => 1369.62],
+    ['ldm_id' => 31, 'unloading_zone_id' => 51, 'cost' => 1582.90],
+
+    ['ldm_id' => 32, 'unloading_zone_id' => 48, 'cost' => 1142.10],
+    ['ldm_id' => 32, 'unloading_zone_id' => 49, 'cost' => 1326.93],
+    ['ldm_id' => 32, 'unloading_zone_id' => 50, 'cost' => 1421.67],
+    ['ldm_id' => 32, 'unloading_zone_id' => 51, 'cost' => 1643.05],
+
+    ['ldm_id' => 33, 'unloading_zone_id' => 48, 'cost' => 1169.98],
+    ['ldm_id' => 33, 'unloading_zone_id' => 49, 'cost' => 1359.32],
+    ['ldm_id' => 33, 'unloading_zone_id' => 50, 'cost' => 1456.37],
+    ['ldm_id' => 33, 'unloading_zone_id' => 51, 'cost' => 1683.16],
+
+    ['ldm_id' => 34, 'unloading_zone_id' => 48, 'cost' => 1197.86],
+    ['ldm_id' => 34, 'unloading_zone_id' => 49, 'cost' => 1391.71],
+    ['ldm_id' => 34, 'unloading_zone_id' => 50, 'cost' => 1491.08],
+    ['ldm_id' => 34, 'unloading_zone_id' => 51, 'cost' => 1723.27],
+
+    ['ldm_id' => 35, 'unloading_zone_id' => 48, 'cost' => 1239.68],
+    ['ldm_id' => 35, 'unloading_zone_id' => 49, 'cost' => 1440.29],
+    ['ldm_id' => 35, 'unloading_zone_id' => 50, 'cost' => 1543.13],
+    ['ldm_id' => 35, 'unloading_zone_id' => 51, 'cost' => 1783.43],
+
+    ['ldm_id' => 36, 'unloading_zone_id' => 48, 'cost' => 1253.62],
+    ['ldm_id' => 36, 'unloading_zone_id' => 49, 'cost' => 1456.49],
+    ['ldm_id' => 36, 'unloading_zone_id' => 50, 'cost' => 1560.48],
+    ['ldm_id' => 36, 'unloading_zone_id' => 51, 'cost' => 1803.48],
+
+    ['ldm_id' => 37, 'unloading_zone_id' => 48, 'cost' => 1309.37],
+    ['ldm_id' => 37, 'unloading_zone_id' => 49, 'cost' => 1521.26],
+    ['ldm_id' => 37, 'unloading_zone_id' => 50, 'cost' => 1629.88],
+    ['ldm_id' => 37, 'unloading_zone_id' => 51, 'cost' => 1883.69],
+
+    ['ldm_id' => 38, 'unloading_zone_id' => 48, 'cost' => 1365.13],
+    ['ldm_id' => 38, 'unloading_zone_id' => 49, 'cost' => 1586.04],
+    ['ldm_id' => 38, 'unloading_zone_id' => 50, 'cost' => 1699.29],
+    ['ldm_id' => 38, 'unloading_zone_id' => 51, 'cost' => 1963.90],
+
+    ['ldm_id' => 39, 'unloading_zone_id' => 48, 'cost' => 1379.07],
+    ['ldm_id' => 39, 'unloading_zone_id' => 49, 'cost' => 1602.24],
+    ['ldm_id' => 39, 'unloading_zone_id' => 50, 'cost' => 1716.64],
+    ['ldm_id' => 39, 'unloading_zone_id' => 51, 'cost' => 1983.96],
+
+    ['ldm_id' => 40, 'unloading_zone_id' => 48, 'cost' => 1420.88],
+    ['ldm_id' => 40, 'unloading_zone_id' => 49, 'cost' => 1650.82],
+    ['ldm_id' => 40, 'unloading_zone_id' => 50, 'cost' => 1768.69],
+    ['ldm_id' => 40, 'unloading_zone_id' => 51, 'cost' => 2044.12],
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             ['ldm_id' => 1, 'unloading_zone_id' => 53, 'cost' => 180],
+    ['ldm_id' => 1, 'unloading_zone_id' => 54, 'cost' => 185],
+    ['ldm_id' => 1, 'unloading_zone_id' => 55, 'cost' => 191],
+
+    ['ldm_id' => 2, 'unloading_zone_id' => 53, 'cost' => 195],
+    ['ldm_id' => 2, 'unloading_zone_id' => 54, 'cost' => 200],
+    ['ldm_id' => 2, 'unloading_zone_id' => 55, 'cost' => 207],
+
+    ['ldm_id' => 3, 'unloading_zone_id' => 53, 'cost' => 238],
+    ['ldm_id' => 3, 'unloading_zone_id' => 54, 'cost' => 245],
+    ['ldm_id' => 3, 'unloading_zone_id' => 55, 'cost' => 253],
+
+    ['ldm_id' => 4, 'unloading_zone_id' => 53, 'cost' => 268],
+    ['ldm_id' => 4, 'unloading_zone_id' => 54, 'cost' => 275],
+    ['ldm_id' => 4, 'unloading_zone_id' => 55, 'cost' => 285],
+
+    ['ldm_id' => 5, 'unloading_zone_id' => 53, 'cost' => 297],
+    ['ldm_id' => 5, 'unloading_zone_id' => 54, 'cost' => 305],
+    ['ldm_id' => 5, 'unloading_zone_id' => 55, 'cost' => 316],
+
+    ['ldm_id' => 6, 'unloading_zone_id' => 53, 'cost' => 341],
+    ['ldm_id' => 6, 'unloading_zone_id' => 54, 'cost' => 350],
+    ['ldm_id' => 6, 'unloading_zone_id' => 55, 'cost' => 362],
+
+    ['ldm_id' => 7, 'unloading_zone_id' => 53, 'cost' => 355],
+    ['ldm_id' => 7, 'unloading_zone_id' => 54, 'cost' => 365],
+    ['ldm_id' => 7, 'unloading_zone_id' => 55, 'cost' => 378],
+
+    ['ldm_id' => 8, 'unloading_zone_id' => 53, 'cost' => 414],
+    ['ldm_id' => 8, 'unloading_zone_id' => 54, 'cost' => 425],
+    ['ldm_id' => 8, 'unloading_zone_id' => 55, 'cost' => 440],
+
+    ['ldm_id' => 9, 'unloading_zone_id' => 53, 'cost' => 472],
+    ['ldm_id' => 9, 'unloading_zone_id' => 54, 'cost' => 485],
+    ['ldm_id' => 9, 'unloading_zone_id' => 55, 'cost' => 502],
+
+    ['ldm_id' => 10, 'unloading_zone_id' => 53, 'cost' => 487],
+    ['ldm_id' => 10, 'unloading_zone_id' => 54, 'cost' => 500],
+    ['ldm_id' => 10, 'unloading_zone_id' => 55, 'cost' => 518],
+        ['ldm_id' => 11, 'unloading_zone_id' => 53, 'cost' => 531],
+    ['ldm_id' => 11, 'unloading_zone_id' => 54, 'cost' => 545],
+    ['ldm_id' => 11, 'unloading_zone_id' => 55, 'cost' => 564],
+
+    ['ldm_id' => 12, 'unloading_zone_id' => 53, 'cost' => 560],
+    ['ldm_id' => 12, 'unloading_zone_id' => 54, 'cost' => 575],
+    ['ldm_id' => 12, 'unloading_zone_id' => 55, 'cost' => 595],
+
+    ['ldm_id' => 13, 'unloading_zone_id' => 53, 'cost' => 589],
+    ['ldm_id' => 13, 'unloading_zone_id' => 54, 'cost' => 605],
+    ['ldm_id' => 13, 'unloading_zone_id' => 55, 'cost' => 626],
+
+    ['ldm_id' => 14, 'unloading_zone_id' => 53, 'cost' => 633],
+    ['ldm_id' => 14, 'unloading_zone_id' => 54, 'cost' => 650],
+    ['ldm_id' => 14, 'unloading_zone_id' => 55, 'cost' => 673],
+
+    ['ldm_id' => 15, 'unloading_zone_id' => 53, 'cost' => 648],
+    ['ldm_id' => 15, 'unloading_zone_id' => 54, 'cost' => 665],
+    ['ldm_id' => 15, 'unloading_zone_id' => 55, 'cost' => 689],
+
+    ['ldm_id' => 16, 'unloading_zone_id' => 53, 'cost' => 706],
+    ['ldm_id' => 16, 'unloading_zone_id' => 54, 'cost' => 725],
+    ['ldm_id' => 16, 'unloading_zone_id' => 55, 'cost' => 751],
+
+    ['ldm_id' => 17, 'unloading_zone_id' => 53, 'cost' => 762],
+    ['ldm_id' => 17, 'unloading_zone_id' => 54, 'cost' => 782],
+    ['ldm_id' => 17, 'unloading_zone_id' => 55, 'cost' => 809],
+
+    ['ldm_id' => 18, 'unloading_zone_id' => 53, 'cost' => 775],
+    ['ldm_id' => 18, 'unloading_zone_id' => 54, 'cost' => 796],
+    ['ldm_id' => 18, 'unloading_zone_id' => 55, 'cost' => 824],
+
+    ['ldm_id' => 19, 'unloading_zone_id' => 53, 'cost' => 817],
+    ['ldm_id' => 19, 'unloading_zone_id' => 54, 'cost' => 839],
+    ['ldm_id' => 19, 'unloading_zone_id' => 55, 'cost' => 868],
+
+    ['ldm_id' => 20, 'unloading_zone_id' => 53, 'cost' => 845],
+    ['ldm_id' => 20, 'unloading_zone_id' => 54, 'cost' => 867],
+    ['ldm_id' => 20, 'unloading_zone_id' => 55, 'cost' => 898],
+
+    ['ldm_id' => 21, 'unloading_zone_id' => 53, 'cost' => 872],
+    ['ldm_id' => 21, 'unloading_zone_id' => 54, 'cost' => 896],
+    ['ldm_id' => 21, 'unloading_zone_id' => 55, 'cost' => 927],
+
+    ['ldm_id' => 22, 'unloading_zone_id' => 53, 'cost' => 914],
+    ['ldm_id' => 22, 'unloading_zone_id' => 54, 'cost' => 938],
+    ['ldm_id' => 22, 'unloading_zone_id' => 55, 'cost' => 971],
+
+    ['ldm_id' => 23, 'unloading_zone_id' => 53, 'cost' => 927],
+    ['ldm_id' => 23, 'unloading_zone_id' => 54, 'cost' => 952],
+    ['ldm_id' => 23, 'unloading_zone_id' => 55, 'cost' => 986],
+
+    ['ldm_id' => 24, 'unloading_zone_id' => 53, 'cost' => 983],
+    ['ldm_id' => 24, 'unloading_zone_id' => 54, 'cost' => 1009],
+    ['ldm_id' => 24, 'unloading_zone_id' => 55, 'cost' => 1044],
+
+    ['ldm_id' => 25, 'unloading_zone_id' => 53, 'cost' => 1038],
+    ['ldm_id' => 25, 'unloading_zone_id' => 54, 'cost' => 1066],
+    ['ldm_id' => 25, 'unloading_zone_id' => 55, 'cost' => 1103],
+
+    ['ldm_id' => 26, 'unloading_zone_id' => 53, 'cost' => 1052],
+    ['ldm_id' => 26, 'unloading_zone_id' => 54, 'cost' => 1080],
+    ['ldm_id' => 26, 'unloading_zone_id' => 55, 'cost' => 1118],
+
+    ['ldm_id' => 27, 'unloading_zone_id' => 53, 'cost' => 1093],
+    ['ldm_id' => 27, 'unloading_zone_id' => 54, 'cost' => 1123],
+    ['ldm_id' => 27, 'unloading_zone_id' => 55, 'cost' => 1162],
+
+    ['ldm_id' => 28, 'unloading_zone_id' => 53, 'cost' => 1121],
+    ['ldm_id' => 28, 'unloading_zone_id' => 54, 'cost' => 1151],
+    ['ldm_id' => 28, 'unloading_zone_id' => 55, 'cost' => 1191],
+
+    ['ldm_id' => 29, 'unloading_zone_id' => 53, 'cost' => 1149],
+    ['ldm_id' => 29, 'unloading_zone_id' => 54, 'cost' => 1179],
+    ['ldm_id' => 29, 'unloading_zone_id' => 55, 'cost' => 1221],
+
+    ['ldm_id' => 30, 'unloading_zone_id' => 53, 'cost' => 1190],
+    ['ldm_id' => 30, 'unloading_zone_id' => 54, 'cost' => 1222],
+    ['ldm_id' => 30, 'unloading_zone_id' => 55, 'cost' => 1265],
+
+     ['ldm_id' => 31, 'unloading_zone_id' => 53, 'cost' => 1204],
+    ['ldm_id' => 31, 'unloading_zone_id' => 54, 'cost' => 1236],
+    ['ldm_id' => 31, 'unloading_zone_id' => 55, 'cost' => 1279],
+
+    ['ldm_id' => 32, 'unloading_zone_id' => 53, 'cost' => 1259],
+    ['ldm_id' => 32, 'unloading_zone_id' => 54, 'cost' => 1293],
+    ['ldm_id' => 32, 'unloading_zone_id' => 55, 'cost' => 1338],
+
+    ['ldm_id' => 33, 'unloading_zone_id' => 53, 'cost' => 1314],
+    ['ldm_id' => 33, 'unloading_zone_id' => 54, 'cost' => 1350],
+    ['ldm_id' => 33, 'unloading_zone_id' => 55, 'cost' => 1397],
+
+    ['ldm_id' => 34, 'unloading_zone_id' => 53, 'cost' => 1328],
+    ['ldm_id' => 34, 'unloading_zone_id' => 54, 'cost' => 1364],
+    ['ldm_id' => 34, 'unloading_zone_id' => 55, 'cost' => 1412],
+
+    ['ldm_id' => 35, 'unloading_zone_id' => 53, 'cost' => 1370],
+    ['ldm_id' => 35, 'unloading_zone_id' => 54, 'cost' => 1406],
+    ['ldm_id' => 35, 'unloading_zone_id' => 55, 'cost' => 1456],
+
+    ['ldm_id' => 36, 'unloading_zone_id' => 53, 'cost' => 1397],
+    ['ldm_id' => 36, 'unloading_zone_id' => 54, 'cost' => 1435],
+    ['ldm_id' => 36, 'unloading_zone_id' => 55, 'cost' => 1485],
+
+    ['ldm_id' => 37, 'unloading_zone_id' => 53, 'cost' => 1425],
+    ['ldm_id' => 37, 'unloading_zone_id' => 54, 'cost' => 1463],
+    ['ldm_id' => 37, 'unloading_zone_id' => 55, 'cost' => 1514],
+
+    ['ldm_id' => 38, 'unloading_zone_id' => 53, 'cost' => 1466],
+    ['ldm_id' => 38, 'unloading_zone_id' => 54, 'cost' => 1506],
+    ['ldm_id' => 38, 'unloading_zone_id' => 55, 'cost' => 1558],
+
+    ['ldm_id' => 39, 'unloading_zone_id' => 53, 'cost' => 1480],
+    ['ldm_id' => 39, 'unloading_zone_id' => 54, 'cost' => 1520],
+    ['ldm_id' => 39, 'unloading_zone_id' => 55, 'cost' => 1573],
+
+    ['ldm_id' => 40, 'unloading_zone_id' => 53, 'cost' => 1535],
+    ['ldm_id' => 40, 'unloading_zone_id' => 54, 'cost' => 1577],
+    ['ldm_id' => 40, 'unloading_zone_id' => 55, 'cost' => 1632],
+
+
+
+
+
+
+
+     ['ldm_id' => 1, 'unloading_zone_id' => 56, 'cost' => 250.00],
+    ['ldm_id' => 1, 'unloading_zone_id' => 57, 'cost' => 278.56],
+    ['ldm_id' => 1, 'unloading_zone_id' => 58, 'cost' => 303.31],
+    ['ldm_id' => 1, 'unloading_zone_id' => 59, 'cost' => 317.33],
+
+    ['ldm_id' => 2, 'unloading_zone_id' => 56, 'cost' => 267.53],
+    ['ldm_id' => 2, 'unloading_zone_id' => 57, 'cost' => 298.09],
+    ['ldm_id' => 2, 'unloading_zone_id' => 58, 'cost' => 324.58],
+    ['ldm_id' => 2, 'unloading_zone_id' => 59, 'cost' => 339.58],
+
+    ['ldm_id' => 3, 'unloading_zone_id' => 56, 'cost' => 320.13],
+    ['ldm_id' => 3, 'unloading_zone_id' => 57, 'cost' => 356.70],
+    ['ldm_id' => 3, 'unloading_zone_id' => 58, 'cost' => 388.40],
+    ['ldm_id' => 3, 'unloading_zone_id' => 59, 'cost' => 406.35],
+
+    ['ldm_id' => 4, 'unloading_zone_id' => 56, 'cost' => 355.19],
+    ['ldm_id' => 4, 'unloading_zone_id' => 57, 'cost' => 395.77],
+    ['ldm_id' => 4, 'unloading_zone_id' => 58, 'cost' => 430.94],
+    ['ldm_id' => 4, 'unloading_zone_id' => 59, 'cost' => 450.85],
+
+    ['ldm_id' => 5, 'unloading_zone_id' => 56, 'cost' => 390.26],
+    ['ldm_id' => 5, 'unloading_zone_id' => 57, 'cost' => 434.84],
+    ['ldm_id' => 5, 'unloading_zone_id' => 58, 'cost' => 473.48],
+    ['ldm_id' => 5, 'unloading_zone_id' => 59, 'cost' => 495.36],
+             ['ldm_id' => 6, 'unloading_zone_id' => 56, 'cost' => 442.86],
+    ['ldm_id' => 6, 'unloading_zone_id' => 57, 'cost' => 493.45],
+    ['ldm_id' => 6, 'unloading_zone_id' => 58, 'cost' => 537.29],
+    ['ldm_id' => 6, 'unloading_zone_id' => 59, 'cost' => 562.12],
+
+    ['ldm_id' => 7, 'unloading_zone_id' => 56, 'cost' => 460.39],
+    ['ldm_id' => 7, 'unloading_zone_id' => 57, 'cost' => 512.98],
+    ['ldm_id' => 7, 'unloading_zone_id' => 58, 'cost' => 558.56],
+    ['ldm_id' => 7, 'unloading_zone_id' => 59, 'cost' => 584.38],
+
+    ['ldm_id' => 8, 'unloading_zone_id' => 56, 'cost' => 530.52],
+    ['ldm_id' => 8, 'unloading_zone_id' => 57, 'cost' => 591.12],
+    ['ldm_id' => 8, 'unloading_zone_id' => 58, 'cost' => 643.65],
+    ['ldm_id' => 8, 'unloading_zone_id' => 59, 'cost' => 673.40],
+
+    ['ldm_id' => 9, 'unloading_zone_id' => 56, 'cost' => 600.65],
+    ['ldm_id' => 9, 'unloading_zone_id' => 57, 'cost' => 669.27],
+    ['ldm_id' => 9, 'unloading_zone_id' => 58, 'cost' => 728.73],
+    ['ldm_id' => 9, 'unloading_zone_id' => 59, 'cost' => 762.41],
+
+    ['ldm_id' => 10, 'unloading_zone_id' => 56, 'cost' => 618.18],
+    ['ldm_id' => 10, 'unloading_zone_id' => 57, 'cost' => 688.80],
+    ['ldm_id' => 10, 'unloading_zone_id' => 58, 'cost' => 750.00],
+    ['ldm_id' => 10, 'unloading_zone_id' => 59, 'cost' => 784.67],
+
+    ['ldm_id' => 11, 'unloading_zone_id' => 56, 'cost' => 670.78],
+    ['ldm_id' => 11, 'unloading_zone_id' => 57, 'cost' => 747.41],
+    ['ldm_id' => 11, 'unloading_zone_id' => 58, 'cost' => 813.82],
+    ['ldm_id' => 11, 'unloading_zone_id' => 59, 'cost' => 851.43],
+
+    ['ldm_id' => 12, 'unloading_zone_id' => 56, 'cost' => 705.84],
+    ['ldm_id' => 12, 'unloading_zone_id' => 57, 'cost' => 786.48],
+    ['ldm_id' => 12, 'unloading_zone_id' => 58, 'cost' => 856.36],
+    ['ldm_id' => 12, 'unloading_zone_id' => 59, 'cost' => 895.94],
+
+    ['ldm_id' => 13, 'unloading_zone_id' => 56, 'cost' => 740.91],
+    ['ldm_id' => 13, 'unloading_zone_id' => 57, 'cost' => 825.55],
+    ['ldm_id' => 13, 'unloading_zone_id' => 58, 'cost' => 898.90],
+    ['ldm_id' => 13, 'unloading_zone_id' => 59, 'cost' => 940.45],
+
+    ['ldm_id' => 14, 'unloading_zone_id' => 56, 'cost' => 793.50],
+    ['ldm_id' => 14, 'unloading_zone_id' => 57, 'cost' => 884.15],
+    ['ldm_id' => 14, 'unloading_zone_id' => 58, 'cost' => 962.72],
+    ['ldm_id' => 14, 'unloading_zone_id' => 59, 'cost' => 1007.21],
+
+    ['ldm_id' => 15, 'unloading_zone_id' => 56, 'cost' => 811.04],
+    ['ldm_id' => 15, 'unloading_zone_id' => 57, 'cost' => 903.69],
+    ['ldm_id' => 15, 'unloading_zone_id' => 58, 'cost' => 983.99],
+    ['ldm_id' => 15, 'unloading_zone_id' => 59, 'cost' => 1029.46],
+
+    ['ldm_id' => 16, 'unloading_zone_id' => 56, 'cost' => 881.17],
+    ['ldm_id' => 16, 'unloading_zone_id' => 57, 'cost' => 981.83],
+    ['ldm_id' => 16, 'unloading_zone_id' => 58, 'cost' => 1069.07],
+    ['ldm_id' => 16, 'unloading_zone_id' => 59, 'cost' => 1118.48],
+
+    ['ldm_id' => 17, 'unloading_zone_id' => 56, 'cost' => 950.13],
+    ['ldm_id' => 17, 'unloading_zone_id' => 57, 'cost' => 1058.67],
+    ['ldm_id' => 17, 'unloading_zone_id' => 58, 'cost' => 1152.74],
+    ['ldm_id' => 17, 'unloading_zone_id' => 59, 'cost' => 1206.01],
+
+    ['ldm_id' => 18, 'unloading_zone_id' => 56, 'cost' => 967.37],
+    ['ldm_id' => 18, 'unloading_zone_id' => 57, 'cost' => 1077.88],
+    ['ldm_id' => 18, 'unloading_zone_id' => 58, 'cost' => 1173.65],
+    ['ldm_id' => 18, 'unloading_zone_id' => 59, 'cost' => 1227.90],
+
+    ['ldm_id' => 19, 'unloading_zone_id' => 56, 'cost' => 1019.09],
+    ['ldm_id' => 19, 'unloading_zone_id' => 57, 'cost' => 1135.51],
+    ['ldm_id' => 19, 'unloading_zone_id' => 58, 'cost' => 1236.40],
+    ['ldm_id' => 19, 'unloading_zone_id' => 59, 'cost' => 1293.55],
+
+    ['ldm_id' => 20, 'unloading_zone_id' => 56, 'cost' => 1053.57],
+    ['ldm_id' => 20, 'unloading_zone_id' => 57, 'cost' => 1173.93],
+    ['ldm_id' => 20, 'unloading_zone_id' => 58, 'cost' => 1278.24],
+    ['ldm_id' => 20, 'unloading_zone_id' => 59, 'cost' => 1337.31],
+
+    ['ldm_id' => 21, 'unloading_zone_id' => 56, 'cost' => 1088.05],
+    ['ldm_id' => 21, 'unloading_zone_id' => 57, 'cost' => 1212.35],
+    ['ldm_id' => 21, 'unloading_zone_id' => 58, 'cost' => 1320.07],
+    ['ldm_id' => 21, 'unloading_zone_id' => 59, 'cost' => 1381.08],
+
+    ['ldm_id' => 22, 'unloading_zone_id' => 56, 'cost' => 1139.77],
+    ['ldm_id' => 22, 'unloading_zone_id' => 57, 'cost' => 1269.98],
+    ['ldm_id' => 22, 'unloading_zone_id' => 58, 'cost' => 1382.82],
+    ['ldm_id' => 22, 'unloading_zone_id' => 59, 'cost' => 1446.73],
+
+    ['ldm_id' => 23, 'unloading_zone_id' => 56, 'cost' => 1157.01],
+    ['ldm_id' => 23, 'unloading_zone_id' => 57, 'cost' => 1289.19],
+    ['ldm_id' => 23, 'unloading_zone_id' => 58, 'cost' => 1403.74],
+    ['ldm_id' => 23, 'unloading_zone_id' => 59, 'cost' => 1468.61],
+
+    ['ldm_id' => 24, 'unloading_zone_id' => 56, 'cost' => 1225.97],
+    ['ldm_id' => 24, 'unloading_zone_id' => 57, 'cost' => 1366.02],
+    ['ldm_id' => 24, 'unloading_zone_id' => 58, 'cost' => 1487.40],
+    ['ldm_id' => 24, 'unloading_zone_id' => 59, 'cost' => 1556.14],
+
+    ['ldm_id' => 25, 'unloading_zone_id' => 56, 'cost' => 1294.93],
+    ['ldm_id' => 25, 'unloading_zone_id' => 57, 'cost' => 1442.86],
+    ['ldm_id' => 25, 'unloading_zone_id' => 58, 'cost' => 1571.07],
+    ['ldm_id' => 25, 'unloading_zone_id' => 59, 'cost' => 1643.68],
+
+    ['ldm_id' => 26, 'unloading_zone_id' => 56, 'cost' => 1312.17],
+    ['ldm_id' => 26, 'unloading_zone_id' => 57, 'cost' => 1462.07],
+    ['ldm_id' => 26, 'unloading_zone_id' => 58, 'cost' => 1591.99],
+    ['ldm_id' => 26, 'unloading_zone_id' => 59, 'cost' => 1665.56],
+
+    ['ldm_id' => 27, 'unloading_zone_id' => 56, 'cost' => 1363.89],
+    ['ldm_id' => 27, 'unloading_zone_id' => 57, 'cost' => 1519.70],
+    ['ldm_id' => 27, 'unloading_zone_id' => 58, 'cost' => 1654.74],
+    ['ldm_id' => 27, 'unloading_zone_id' => 59, 'cost' => 1731.21],
+
+    ['ldm_id' => 28, 'unloading_zone_id' => 56, 'cost' => 1398.37],
+    ['ldm_id' => 28, 'unloading_zone_id' => 57, 'cost' => 1558.12],
+    ['ldm_id' => 28, 'unloading_zone_id' => 58, 'cost' => 1696.57],
+    ['ldm_id' => 28, 'unloading_zone_id' => 59, 'cost' => 1774.98],
+
+    ['ldm_id' => 29, 'unloading_zone_id' => 56, 'cost' => 1432.85],
+    ['ldm_id' => 29, 'unloading_zone_id' => 57, 'cost' => 1596.54],
+    ['ldm_id' => 29, 'unloading_zone_id' => 58, 'cost' => 1738.40],
+    ['ldm_id' => 29, 'unloading_zone_id' => 59, 'cost' => 1818.74],
+
+    ['ldm_id' => 30, 'unloading_zone_id' => 56, 'cost' => 1484.57],
+    ['ldm_id' => 30, 'unloading_zone_id' => 57, 'cost' => 1654.17],
+    ['ldm_id' => 30, 'unloading_zone_id' => 58, 'cost' => 1801.15],
+    ['ldm_id' => 30, 'unloading_zone_id' => 59, 'cost' => 1884.39],
+
+    ['ldm_id' => 31, 'unloading_zone_id' => 56, 'cost' => 1501.81],
+    ['ldm_id' => 31, 'unloading_zone_id' => 57, 'cost' => 1673.38],
+    ['ldm_id' => 31, 'unloading_zone_id' => 58, 'cost' => 1822.07],
+    ['ldm_id' => 31, 'unloading_zone_id' => 59, 'cost' => 1906.28],
+
+    ['ldm_id' => 32, 'unloading_zone_id' => 56, 'cost' => 1570.78],
+    ['ldm_id' => 32, 'unloading_zone_id' => 57, 'cost' => 1750.22],
+    ['ldm_id' => 32, 'unloading_zone_id' => 58, 'cost' => 1905.74],
+    ['ldm_id' => 32, 'unloading_zone_id' => 59, 'cost' => 1993.81],
+
+    ['ldm_id' => 33, 'unloading_zone_id' => 56, 'cost' => 1639.74],
+    ['ldm_id' => 33, 'unloading_zone_id' => 57, 'cost' => 1827.06],
+    ['ldm_id' => 33, 'unloading_zone_id' => 58, 'cost' => 1989.40],
+    ['ldm_id' => 33, 'unloading_zone_id' => 59, 'cost' => 2081.34],
+
+    ['ldm_id' => 34, 'unloading_zone_id' => 56, 'cost' => 1656.98],
+    ['ldm_id' => 34, 'unloading_zone_id' => 57, 'cost' => 1846.27],
+    ['ldm_id' => 34, 'unloading_zone_id' => 58, 'cost' => 2010.32],
+    ['ldm_id' => 34, 'unloading_zone_id' => 59, 'cost' => 2103.23],
+
+    ['ldm_id' => 35, 'unloading_zone_id' => 56, 'cost' => 1708.70],
+    ['ldm_id' => 35, 'unloading_zone_id' => 57, 'cost' => 1903.90],
+    ['ldm_id' => 35, 'unloading_zone_id' => 58, 'cost' => 2073.07],
+    ['ldm_id' => 35, 'unloading_zone_id' => 59, 'cost' => 2168.88],
+
+    ['ldm_id' => 36, 'unloading_zone_id' => 56, 'cost' => 1743.18],
+    ['ldm_id' => 36, 'unloading_zone_id' => 57, 'cost' => 1942.32],
+    ['ldm_id' => 36, 'unloading_zone_id' => 58, 'cost' => 2114.90],
+    ['ldm_id' => 36, 'unloading_zone_id' => 59, 'cost' => 2212.64],
+
+    ['ldm_id' => 37, 'unloading_zone_id' => 56, 'cost' => 1777.66],
+    ['ldm_id' => 37, 'unloading_zone_id' => 57, 'cost' => 1980.74],
+    ['ldm_id' => 37, 'unloading_zone_id' => 58, 'cost' => 2156.74],
+    ['ldm_id' => 37, 'unloading_zone_id' => 59, 'cost' => 2256.41],
+
+    ['ldm_id' => 38, 'unloading_zone_id' => 56, 'cost' => 1829.38],
+    ['ldm_id' => 38, 'unloading_zone_id' => 57, 'cost' => 2038.36],
+    ['ldm_id' => 38, 'unloading_zone_id' => 58, 'cost' => 2219.49],
+    ['ldm_id' => 38, 'unloading_zone_id' => 59, 'cost' => 2322.06],
+
+    ['ldm_id' => 39, 'unloading_zone_id' => 56, 'cost' => 1846.62],
+    ['ldm_id' => 39, 'unloading_zone_id' => 57, 'cost' => 2057.57],
+    ['ldm_id' => 39, 'unloading_zone_id' => 58, 'cost' => 2240.40],
+    ['ldm_id' => 39, 'unloading_zone_id' => 59, 'cost' => 2343.94],
+
+
+    ['ldm_id' => 40, 'unloading_zone_id' => 56, 'cost' => 1915.58],
+    ['ldm_id' => 40, 'unloading_zone_id' => 57, 'cost' => 2134.41],
+    ['ldm_id' => 40, 'unloading_zone_id' => 58, 'cost' => 2324.07],
+    ['ldm_id' => 40, 'unloading_zone_id' => 59, 'cost' => 2431.48],
+
+    ['ldm_id' => 1, 'unloading_zone_id' => 52, 'cost' => 180],
+    ['ldm_id' => 2, 'unloading_zone_id' => 52, 'cost' => 193],
+    ['ldm_id' => 3, 'unloading_zone_id' => 52, 'cost' => 234],
+    ['ldm_id' => 4, 'unloading_zone_id' => 52, 'cost' => 261],
+    ['ldm_id' => 5, 'unloading_zone_id' => 52, 'cost' => 288],
+    ['ldm_id' => 6, 'unloading_zone_id' => 52, 'cost' => 328],
+    ['ldm_id' => 7, 'unloading_zone_id' => 52, 'cost' => 341],
+    ['ldm_id' => 8, 'unloading_zone_id' => 52, 'cost' => 395],
+    ['ldm_id' => 9, 'unloading_zone_id' => 52, 'cost' => 449],
+    ['ldm_id' => 10, 'unloading_zone_id' => 52, 'cost' => 462],
+    ['ldm_id' => 11, 'unloading_zone_id' => 52, 'cost' => 503],
+    ['ldm_id' => 12, 'unloading_zone_id' => 52, 'cost' => 530],
+    ['ldm_id' => 13, 'unloading_zone_id' => 52, 'cost' => 556],
+    ['ldm_id' => 14, 'unloading_zone_id' => 52, 'cost' => 597],
+    ['ldm_id' => 15, 'unloading_zone_id' => 52, 'cost' => 610],
+    ['ldm_id' => 16, 'unloading_zone_id' => 52, 'cost' => 664],
+    ['ldm_id' => 17, 'unloading_zone_id' => 52, 'cost' => 716],
+    ['ldm_id' => 18, 'unloading_zone_id' => 52, 'cost' => 729],
+    ['ldm_id' => 19, 'unloading_zone_id' => 52, 'cost' => 768],
+    ['ldm_id' => 20, 'unloading_zone_id' => 52, 'cost' => 794],
+    ['ldm_id' => 21, 'unloading_zone_id' => 52, 'cost' => 820],
+    ['ldm_id' => 22, 'unloading_zone_id' => 52, 'cost' => 859],
+    ['ldm_id' => 23, 'unloading_zone_id' => 52, 'cost' => 872],
+    ['ldm_id' => 24, 'unloading_zone_id' => 52, 'cost' => 924],
+    ['ldm_id' => 25, 'unloading_zone_id' => 52, 'cost' => 976],
+    ['ldm_id' => 26, 'unloading_zone_id' => 52, 'cost' => 989],
+    ['ldm_id' => 27, 'unloading_zone_id' => 52, 'cost' => 1028],
+    ['ldm_id' => 28, 'unloading_zone_id' => 52, 'cost' => 1054],
+    ['ldm_id' => 29, 'unloading_zone_id' => 52, 'cost' => 1080],
+    ['ldm_id' => 30, 'unloading_zone_id' => 52, 'cost' => 1119],
+    ['ldm_id' => 31, 'unloading_zone_id' => 52, 'cost' => 1132],
+    ['ldm_id' => 32, 'unloading_zone_id' => 52, 'cost' => 1184],
+    ['ldm_id' => 33, 'unloading_zone_id' => 52, 'cost' => 1236],
+    ['ldm_id' => 34, 'unloading_zone_id' => 52, 'cost' => 1249],
+    ['ldm_id' => 35, 'unloading_zone_id' => 52, 'cost' => 1288],
+    ['ldm_id' => 36, 'unloading_zone_id' => 52, 'cost' => 1314],
+    ['ldm_id' => 37, 'unloading_zone_id' => 52, 'cost' => 1340],
+    ['ldm_id' => 38, 'unloading_zone_id' => 52, 'cost' => 1378],
+    ['ldm_id' => 39, 'unloading_zone_id' => 52, 'cost' => 1391],
+    ['ldm_id' => 40, 'unloading_zone_id' => 52, 'cost' => 1443],
         ];
 
 

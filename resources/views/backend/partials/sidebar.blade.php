@@ -209,7 +209,7 @@
                         <span class="menu-icon">
                             <i class="fa-solid fa-truck-fast" style="font-size: 20px;"></i>
                         </span>
-                        <span class="menu-title">Unloading Price</span>
+                        <span class="menu-title">Unloading delivery cost</span>
                     </a>
                 </div>
                 <div class="menu-item">

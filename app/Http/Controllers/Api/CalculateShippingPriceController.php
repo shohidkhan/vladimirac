@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Exceptions\ServiceException;
 use App\Http\Controllers\Controller;
 use App\Models\Country;
 use App\Models\LoadingArea;
@@ -12,15 +13,16 @@ use App\Models\UnloadingArea;
 use App\Models\UnloadingPrice;
 use App\Services\TransportCostService;
 use App\Traits\ApiResponse;
+use Exception;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator;
-
+use Illuminate\Http\JsonResponse;
 class CalculateShippingPriceController extends Controller
 {
      use ApiResponse;
     public function calculateShippingPrice(Request $request, TransportCostService $service){
-
-        $validator = Validator::make($request->all(),[
+        try{
+             $validator = Validator::make($request->all(),[
                 'loading_country_id' => 'required|exists:countries,id',
                 'loading_postal_code' => 'required|min:2',
                 'cargo_type' => 'required',
@@ -60,11 +62,18 @@ class CalculateShippingPriceController extends Controller
         $totalCost = $service->calculate($request);
 
 
-        // return $totalCost;
+        return $this->success(['total_cost' => round($totalCost['total_cost']),'estimated_time' => $totalCost['estimated_time']], 'Shipping price calculated successfully',200);
 
 
 
-
-        return $this->success($totalCost, 'Shipping price calculated successfully',200);
+        } catch (ServiceException $e) {
+            return response()->json([
+                'success' => false,
+                'message' => $e->getMessage(),
+            ], $e->getStatusCode());
+        }
+        catch(Exception $e){
+            return $this->error([],$e->getMessage(),404);
+        }
     }
 }

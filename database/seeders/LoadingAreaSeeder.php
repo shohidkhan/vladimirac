@@ -52,6 +52,12 @@ class LoadingAreaSeeder extends Seeder
             ],
             [
                 'loading_zone_id' => 3,
+                'area_name' => 'VALENCIA',
+                'postal_code' => '46001',
+                'created_at' => now(),
+            ],
+            [
+                'loading_zone_id' => 3,
                 'area_name' => 'ZARAGOZA',
                 'postal_code' => '50001',
                 'created_at' => now(),

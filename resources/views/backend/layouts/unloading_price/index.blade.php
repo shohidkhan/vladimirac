@@ -108,8 +108,8 @@
                             {
                                 data: 'ldm_id',
                                 name: 'ldm_id',
-                                orderable: true,
-                                searchable: true
+                                orderable: false,
+                                searchable: false
                             },
                             {
                                 data: 'unloading_zone_id',
@@ -123,7 +123,7 @@
                                 data: 'cost',
                                 name: 'cost',
                                 orderable: true,
-                                searchable: true
+                                searchable: false
                             },
 
                             {
