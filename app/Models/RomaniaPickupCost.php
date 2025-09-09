@@ -9,6 +9,6 @@ class RomaniaPickupCost extends Model
     protected $guarded = [];
 
     public function ldmValue(){
-        return $this->belongsTo(Ldm::class, 'ldm_id');
+        return $this->belongsTo(LDM::class, 'ldm_id');
     }
 }

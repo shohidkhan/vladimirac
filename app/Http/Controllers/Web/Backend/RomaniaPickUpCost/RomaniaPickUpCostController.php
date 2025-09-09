@@ -20,7 +20,6 @@ class RomaniaPickUpCostController extends Controller
 
             return DataTables::of($data)
                 ->addIndexColumn()
-
                 ->addColumn('ldm_id',function($data){
                     return $data->ldmValue ? $data->ldmValue->ldm : '-';
                 })
