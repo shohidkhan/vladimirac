@@ -18,6 +18,8 @@ Route::controller(ProfileController::class)->group(function () {
     Route::post('/update-profile', 'UpdateProfile')->name('update.profile');
 });
 
+
+
 //! Route for SystemSettingController
 Route::controller(SystemSettingController::class)->group(function () {
     Route::get('/system-setting', 'index')->name('system.index');
