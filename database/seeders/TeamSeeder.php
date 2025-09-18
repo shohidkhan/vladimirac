@@ -24,7 +24,7 @@ class TeamSeeder extends Seeder
             ],
             [
                 'name' => 'Jane Smith',
-                'image' => '/backend/images/t1.png',
+                'image' => '/backend/images/t1.jpg',
                 'twitter' => 'https://twitter.com/janesmith',
                 'linkedin' => 'https://linkedin.com/in/janesmith',
                 'position' => 'Project Manager',
@@ -33,7 +33,7 @@ class TeamSeeder extends Seeder
             ],
             [
                 'name' => 'Bob Brown',
-                'image' => '/backend/images/t2.png',
+                'image' => '/backend/images/t2.jpg',
                 'twitter' => null,
                 'position' => 'Data Analyst',
                 'linkedin' => null,
@@ -42,7 +42,7 @@ class TeamSeeder extends Seeder
             ],
             [
                 'name' => 'Bob Brown',
-                'image' => '/backend/images/t3.png',
+                'image' => '/backend/images/t3.jpg',
                 'twitter' => null,
                 'position' => 'Data Analyst',
                 'linkedin' => null,
