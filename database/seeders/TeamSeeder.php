@@ -15,7 +15,7 @@ class TeamSeeder extends Seeder
         Team::insert([
             [
                 'name' => 'John Doe',
-                'image' => '/backend/images/1.png',
+                'image' => '/backend/images/t.jpg',
                 'twitter' => 'https://twitter.com/johndoe',
                 'linkedin' => 'https://linkedin.com/in/johndoe',
                 'position' => 'Software Engineer',
@@ -24,7 +24,7 @@ class TeamSeeder extends Seeder
             ],
             [
                 'name' => 'Jane Smith',
-                'image' => '/backend/images/2.png',
+                'image' => '/backend/images/t1.png',
                 'twitter' => 'https://twitter.com/janesmith',
                 'linkedin' => 'https://linkedin.com/in/janesmith',
                 'position' => 'Project Manager',
@@ -33,7 +33,16 @@ class TeamSeeder extends Seeder
             ],
             [
                 'name' => 'Bob Brown',
-                'image' => '/backend/images/3.png',
+                'image' => '/backend/images/t2.png',
+                'twitter' => null,
+                'position' => 'Data Analyst',
+                'linkedin' => null,
+                'status' => 'inactive',
+                'bio' => 'Bob is a data analyst who loves working with big data and machine learning.',
+            ],
+            [
+                'name' => 'Bob Brown',
+                'image' => '/backend/images/t3.png',
                 'twitter' => null,
                 'position' => 'Data Analyst',
                 'linkedin' => null,
