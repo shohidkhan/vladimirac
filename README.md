@@ -6,9 +6,7 @@
 
 <p> A Laravel starter kit with an awesome admin panel setup, user login & logout, registration, status, delete, profile settings and system information, and many more. </p>
 
-## Contributor 😎
 
--   <a href="https://github.com/mizanurmillon" target="_blank">Md Mizanur Rahman</a>
 
 ## Installation 🤷‍♂
 
